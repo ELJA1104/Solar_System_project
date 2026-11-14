@@ -1,69 +1,102 @@
-a = 149.6*10^6 km
+a = 1.496*10^8 kilometers
 b = planet distance or planet size
 
 Ratio: C = (a/b), 10/C
 
-Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also include min and max), avg axis rotation speed, planet tilt angle, day.
+Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also include min and max), avg axis rotation speed, planet tilt angle, duration of  day.
 
 1)Sun: 
-* Diameter: 1,391,400 km
-* Avg distance from the sun; It IS the Sun
+* Diameter: 1,391,400 kilometers
+* Avg distance from the Sun: It IS the Sun <insert curse word>
 * Avg orbital speed: -
 * Avg axis rotation speed: -
-* Tilt angle: 7.25
+* Tilt angle: 7.25 degrees
+* Duration of day: N/A
 
 2) Mercury
-* Diameter: 1,550 km
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 4,880 kilometers
+* Tilt angle: 2 degrees
+* Duration of day: 176 Earth days
+* Avg axis rotation speed: 59 Earth days
+* Direction of axis rotation: Counterclockwise
+* Avg distance from the Sun: 5.8*10^7 kilometers
+* Avg orbital speed: 47 kilometer/second
+* Duration for a full orbit around the Sun: 88 Earth Days
+* Circumference of orbit: 3.6*10^8 kilometers
 
 3) Venus
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 12,104 kilometers
+* Tilt angle: 3 degrees
+* Duration of day: 243 Earth days
+* Avg axis rotation speed: 6.52 kilometers/h
+* Direction of axis rotation: Clockwise
+* Avg distance from the Sun: 1.08*10^8 kilometers
+* Avg orbital speed: 35.02 kilometer/second
+* Duration for a full orbit around the Sun: 225 Earth days
+* Circumference of orbit: 6.8*10^8 kilometers
 
 4) Earth
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 12,756 kilometers
+* Tilt angle: 23.4 degrees
+* Duration of day: 1 Earth day (23.9 hours)
+* Avg axis rotation speed: 1,674.7 kilometers/h
+* Direction of axis rotation: Counterclockwise
+* Avg distance from the Sun: 1.496*10^8 kilometers
+* Avg orbital speed: 29.78 kilometer/second
+* Duration for a full orbit around the Sun: 365.25 Earth Days
+* Circumference of orbit: 9.4*10^8 kilometers
 
 5) Mars
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 6,780 kilometers
+* Tilt angle: 23.4 degrees
+* Duration of day: 24.6 hours
+* Avg axis rotation speed: 867.5 kilometers/h
+* Direction of axis rotation: Counterclockwise
+* Avg distance from the Sun: 2.28*10^8 kilometers
+* Avg orbital speed: 24.07 kilometer/second
+* Duration for a full orbit around the Sun: 687 Earth days
+* Circumference of orbit: 1.43*10^9 kilometers
 
 6) Jupiter
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 139,822 kilometers
+* Tilt angle: 3 degrees
+* Duration of day: 9.9 hours
+* Avg axis rotation speed: 9.9 hours
+* Direction of axis rotation: Counterclockwise
+* Avg distance from the Sun: 7.78*10^8 kilometers
+* Avg orbital speed: 13.06 kilometer/second
+* Duration for a full orbit around the Sun: 4,333 Earth days
+* Circumference of orbit: 4.89*10^9 kilometers
 
 7) Saturn
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 120,500 kilometers
+* Tilt angle: 26.73 degrees
+* Duration of day: 10.7 hours
+* Avg axis rotation speed: 10.7 hours
+* Direction of axis rotation: Counterclockwise
+* Avg distance from the Sun: 1.4*10^9 kilometers
+* Avg orbital speed: 9.68 kilometer/second
+* Duration for a full orbit around the Sun: 10,756 Earth days
+* Circumference of orbit: 8.99*10^9 kilometers
 
 8) Uranus
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 51,118 kilometers
+* Tilt angle: 97.77 degrees
+* Duration of day: 17 hours
+* Avg axis rotation speed: 17 hours
+* Direction of axis rotation: Clockwise
+* Avg distance from the Sun: 2.9*10^9 kilometers
+* Avg orbital speed: 6.8 kilometers/second
+* Duration for a full orbit around the Sun: 30,687 Earth days
+* Circumference of orbit: 1.8*10^10 kilometers
 
 9) Neptune
-* Diameter: 
-* Avg distance from the sun: 
-* Avg orbital speed: 
-* Avg axis rotation speed: 
-* Tilt angle: 
+* Diameter: 49,528 kilometers
+* Tilt angle: 28 degrees
+* Duration of day: 16 hours
+* Avg axis rotation speed: 16 hours
+* Direction of axis rotation: Counterclockwise
+* Avg distance from the Sun: 4.5*10^9 kilometers
+* Avg orbital speed: 5.45 kilometers/second
+* Duration for a full orbit around the Sun: 60,190 Earth days
+* Circumference of orbit: 2.837*10^10 kilometers
