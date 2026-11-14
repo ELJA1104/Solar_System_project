@@ -1,10 +1,69 @@
-Planet radius:
-Sun:
-Mercury:
-Venus:
-Earth:
-Mars:
-Jupiter:
-Saturn:
-Uranus:
-Neptune:
+a = 149.6*10^6 km
+b = planet distance or planet size
+
+Ratio: C = (a/b), 10/C
+
+Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also include min and max), avg axis rotation speed, planet tilt angle, day.
+
+1)Sun: 
+* Diameter: 1,391,400 km
+* Avg distance from the sun; It IS the Sun
+* Avg orbital speed: -
+* Avg axis rotation speed: -
+* Tilt angle: 7.25
+
+2) Mercury
+* Diameter: 1,550 km
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+3) Venus
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+4) Earth
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+5) Mars
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+6) Jupiter
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+7) Saturn
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+8) Uranus
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
+
+9) Neptune
+* Diameter: 
+* Avg distance from the sun: 
+* Avg orbital speed: 
+* Avg axis rotation speed: 
+* Tilt angle: 
