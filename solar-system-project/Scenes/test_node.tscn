@@ -12,12 +12,12 @@ albedo_color = Color(0.63534296, 0.586223, 5.7756904e-07, 1)
 closed = true
 bake_interval = 0.01
 _data = {
-"points": PackedVector3Array(-1.75, 0, 0, 1.75, 0, 0, 0, 0, -3, 0, 0, -1.75, 0, 0, 1.75, 3, 0, 0, 1.75, 0, 0, -1.75, 0, 0, 0, 0, 3, 0, 0, 1.75, 0, 0, -1.75, -3, 0, 0),
+"points": PackedVector3Array(-14.5, 0, 0, 14.5, 0, 0, 0, 0, -29, 0, 0, -14.5, 0, 0, 14.5, 29, 0, 0, 14.5, 0, 0, -14.5, 0, 0, 0, 0, 29, 0, 0, 14.5, 0, 0, -14.5, -29, 0, 0),
 "tilts": PackedFloat32Array(0, 0, 0, 0)
 }
 point_count = 4
 
-[sub_resource type="BoxMesh" id="BoxMesh_5fwwm"]
+[sub_resource type="SphereMesh" id="SphereMesh_5fwwm"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2boku"]
 vertex_color_use_as_albedo = true
@@ -26,59 +26,225 @@ albedo_color = Color(0.500095, 0.50009507, 0.500095, 1)
 [sub_resource type="Curve3D" id="Curve3D_00acv"]
 closed = true
 _data = {
-"points": PackedVector3Array(-5.75, 0, 0, 5.75, 0, 0, 0, 0, -10, 0, 0, -5.75, 0, 0, 5.75, 10, 0, 0, 5.75, 0, 0, -5.75, 0, 0, 0, 0, 10, 0, 0, 5.75, 0, 0, -5.75, -10, 0, 0),
+"points": PackedVector3Array(-27, 0, 0, 27, 0, 0, 0, 0, -54, 0, 0, -27, 0, 0, 27, 54, 0, 0, 27, 0, 0, -27, 0, 0, 0, 0, 54, 0, 0, 27, 0, 0, -27, -54, 0, 0),
 "tilts": PackedFloat32Array(0, 0, 0, 0)
 }
 point_count = 4
 
-[sub_resource type="BoxMesh" id="BoxMesh_ylgs7"]
+[sub_resource type="SphereMesh" id="SphereMesh_ac70p"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k16tl"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jx171"]
 vertex_color_use_as_albedo = true
-albedo_color = Color(0.7093444, 0.5286661, 0.047561362, 1)
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_ylgs7"]
+closed = true
+_data = {
+"points": PackedVector3Array(-37.4, 0, 0, 37.4, 0, 0, 0, 0, -74.8, 0, 0, -37.4, 0, 0, 37.4, 74.8, 0, 0, 37.4, 0, 0, -37.4, 0, 0, 0, 0, 74.8, 0, 0, 37.4, 0, 0, -37.4, -74.8, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="SphereMesh" id="SphereMesh_jx171"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5o1eg"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_yt4ne"]
+closed = true
+_data = {
+"points": PackedVector3Array(-57, 0, 0, 57, 0, 0, 0, 0, -114, 0, 0, -57, 0, 0, 57, 114, 0, 0, 57, 0, 0, -57, 0, 0, 0, 0, 114, 0, 0, 57, 0, 0, -57, -114, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="SphereMesh" id="SphereMesh_nqv1u"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_geit6"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_oo4um"]
+closed = true
+_data = {
+"points": PackedVector3Array(-194.5, 0, 0, 194.5, 0, 0, 0, 0, -389, 0, 0, -194.5, 0, 0, 194.5, 389, 0, 0, 194.5, 0, 0, -195.5, 0, 0, 0, 0, 389, 0, 0, 194.5, 0, 0, -194.5, -389, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="SphereMesh" id="SphereMesh_a0i6e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ws8nv"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_jud47"]
+closed = true
+_data = {
+"points": PackedVector3Array(-350, 0, 0, 350, 0, 0, 0, 0, -700, 0, 0, -350, 0, 0, 350, 700, 0, 0, 350, 0, 0, -350, 0, 0, 0, 0, 700, 0, 0, 350, 0, 0, -350, -700, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="SphereMesh" id="SphereMesh_j6s5q"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3r6tb"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_2boku"]
+closed = true
+_data = {
+"points": PackedVector3Array(-725, 0, 0, 725, 0, 0, 0, 0, -1450, 0, 0, -725, 0, 0, 725, 1450, 0, 0, 725, 0, 0, -725, 0, 0, 0, 0, 1450, 0, 0, 725, 0, 0, -725, -1450, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="SphereMesh" id="SphereMesh_bfvt6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2n854"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_k16tl"]
+closed = true
+_data = {
+"points": PackedVector3Array(-1125, 0, 0, 1125, 0, 0, 0, 0, -2250, 0, 0, -1125, 0, 0, 1125, 2250, 0, 0, 1125, 0, 0, -1125, 0, 0, 0, 0, 2250, 0, 0, 1125, 0, 0, -1125, -2250, 0, 0),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="SphereMesh" id="SphereMesh_dorrq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_isgij"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
 
 [node name="Test_Node" type="Node3D" unique_id=823061864]
 script = ExtResource("1_00acv")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=599568856]
-transform = Transform3D(1, 0, 0, 0, 0.48602283, 0.8739461, 0, -0.8739461, 0.48602283, 2.3708496, 14.579895, 8.682129)
+transform = Transform3D(1, 0, 0, 0, 0.48602286, 0.87394613, 0, -0.87394613, 0.48602286, 2.3708496, 1439.0583, 8.682129)
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Sun (placeholder)" unique_id=1791569584]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+transform = Transform3D(40, 0, 0, 0, 40, 0, 0, 0, 40, 0, 0, 0)
 mesh = SubResource("SphereMesh_etm2j")
 surface_material_override/0 = SubResource("StandardMaterial3D_jud47")
 
-[node name="Path3D (1)" type="Path3D" parent="." unique_id=211005002]
+[node name="Mercury orbit" type="Path3D" parent="." unique_id=211005002]
 curve = SubResource("Curve3D_etm2j")
 
-[node name="PathFollow3D" type="PathFollow3D" parent="Path3D (1)" unique_id=1695932250]
-transform = Transform3D(0.9999826, 0, 0, 0, 1, 0, 0, 0, 0.9999826, 0, 0, -3)
+[node name="PathFollow3D" type="PathFollow3D" parent="Mercury orbit" unique_id=1695932250]
+transform = Transform3D(0.9999826, 0, 0, 0, 1, 0, 0, 0, 0.9999826, 0, 0, -29)
 rotation_mode = 0
 
-[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Path3D (1)/PathFollow3D" unique_id=1851319568]
-remote_path = NodePath("../../MeshInstance3D")
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Mercury orbit/PathFollow3D" unique_id=1851319568]
+remote_path = NodePath("../../Mercury")
 update_rotation = false
 update_scale = false
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Path3D (1)" unique_id=1917434618]
-transform = Transform3D(1.0000513, 0, 7.1525574e-07, 0, 1, 0, -7.1525574e-07, 0, 1.0000513, 0, 0, -3)
-mesh = SubResource("BoxMesh_5fwwm")
+[node name="Mercury" type="MeshInstance3D" parent="Mercury orbit" unique_id=1917434618]
+transform = Transform3D(5, 0, 3.5760954e-06, 0, 5, 0, -3.5760954e-06, 0, 5, 0, 0, -29)
+mesh = SubResource("SphereMesh_5fwwm")
 surface_material_override/0 = SubResource("StandardMaterial3D_2boku")
 
-[node name="Path3D (2)" type="Path3D" parent="." unique_id=979593273]
+[node name="Venus Orbit" type="Path3D" parent="." unique_id=1599145214]
 curve = SubResource("Curve3D_00acv")
 
-[node name="PathFollow3D" type="PathFollow3D" parent="Path3D (2)" unique_id=1383296163]
-transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -10)
+[node name="PathFollow3D" type="PathFollow3D" parent="Venus Orbit" unique_id=1295931363]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -54)
 
-[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Path3D (2)/PathFollow3D" unique_id=588657585]
-remote_path = NodePath("../../MeshInstance3D")
-update_rotation = false
-update_scale = false
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Venus Orbit/PathFollow3D" unique_id=1626494387]
+remote_path = NodePath("../../Venus")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Path3D (2)" unique_id=1007184796]
-transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -10)
-mesh = SubResource("BoxMesh_ylgs7")
-surface_material_override/0 = SubResource("StandardMaterial3D_k16tl")
+[node name="Venus" type="MeshInstance3D" parent="Venus Orbit" unique_id=1401638393]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -54)
+mesh = SubResource("SphereMesh_ac70p")
+surface_material_override/0 = SubResource("StandardMaterial3D_jx171")
+
+[node name="Earth orbit" type="Path3D" parent="." unique_id=1276979611]
+curve = SubResource("Curve3D_ylgs7")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Earth orbit" unique_id=686846376]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -74.8)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Earth orbit/PathFollow3D" unique_id=812334770]
+remote_path = NodePath("../../Earth")
+
+[node name="Earth" type="MeshInstance3D" parent="Earth orbit" unique_id=1378826330]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -74.8)
+mesh = SubResource("SphereMesh_jx171")
+surface_material_override/0 = SubResource("StandardMaterial3D_5o1eg")
+
+[node name="Mars Orbit" type="Path3D" parent="." unique_id=129659173]
+curve = SubResource("Curve3D_yt4ne")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Mars Orbit" unique_id=927545847]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -114)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Mars Orbit/PathFollow3D" unique_id=534426534]
+remote_path = NodePath("../../Mars")
+
+[node name="Mars" type="MeshInstance3D" parent="Mars Orbit" unique_id=698530171]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -114)
+mesh = SubResource("SphereMesh_nqv1u")
+surface_material_override/0 = SubResource("StandardMaterial3D_geit6")
+
+[node name="Jupiter orbit" type="Path3D" parent="." unique_id=1956678212]
+curve = SubResource("Curve3D_oo4um")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Jupiter orbit" unique_id=309700352]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -389)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Jupiter orbit/PathFollow3D" unique_id=569145299]
+remote_path = NodePath("../../Jupiter")
+
+[node name="Jupiter" type="MeshInstance3D" parent="Jupiter orbit" unique_id=589810690]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -389)
+mesh = SubResource("SphereMesh_a0i6e")
+surface_material_override/0 = SubResource("StandardMaterial3D_ws8nv")
+
+[node name="Saturn orbit" type="Path3D" parent="." unique_id=512434295]
+curve = SubResource("Curve3D_jud47")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Saturn orbit" unique_id=1917160338]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -700)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Saturn orbit/PathFollow3D" unique_id=37452804]
+remote_path = NodePath("../../Saturn")
+
+[node name="Saturn" type="MeshInstance3D" parent="Saturn orbit" unique_id=181506966]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -700)
+mesh = SubResource("SphereMesh_j6s5q")
+surface_material_override/0 = SubResource("StandardMaterial3D_3r6tb")
+
+[node name="Uranus orbit" type="Path3D" parent="." unique_id=1698361453]
+curve = SubResource("Curve3D_2boku")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Uranus orbit" unique_id=476361928]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -1450)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Uranus orbit/PathFollow3D" unique_id=812163449]
+remote_path = NodePath("../../Uranus")
+
+[node name="Uranus" type="MeshInstance3D" parent="Uranus orbit" unique_id=1470314343]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -1450)
+mesh = SubResource("SphereMesh_bfvt6")
+surface_material_override/0 = SubResource("StandardMaterial3D_2n854")
+
+[node name="Neptune orbit" type="Path3D" parent="." unique_id=381196767]
+curve = SubResource("Curve3D_k16tl")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Neptune orbit" unique_id=2025993212]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -2250)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Neptune orbit/PathFollow3D" unique_id=171720051]
+remote_path = NodePath("../../Neptune")
+
+[node name="Neptune" type="MeshInstance3D" parent="Neptune orbit" unique_id=1334216088]
+transform = Transform3D(-4.3711385e-08, 0, -0.9999999, 0, 1, 0, 0.9999999, 0, -4.3711385e-08, 0, 0, -2250)
+mesh = SubResource("SphereMesh_dorrq")
+surface_material_override/0 = SubResource("StandardMaterial3D_isgij")
