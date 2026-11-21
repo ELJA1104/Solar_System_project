@@ -1,10 +1,5 @@
-"a = 1.496*10^8 kilometers
-b = planet distance or planet size
 
-Ratio: C = (a/b); 10/C"
 
-2000km : 1m
-1:1*10^-5
 Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also include min and max), avg axis rotation speed, planet tilt angle, duration of  day.
 
 1)Sun: 
