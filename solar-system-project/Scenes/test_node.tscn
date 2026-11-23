@@ -23,8 +23,9 @@ point_count = 2
 vertex_color_use_as_albedo = true
 albedo_color = Color(0.500095, 0.50009507, 0.500095, 1)
 
-[node name="Test_Node" type="Node3D" unique_id=823061864]
+[node name="Test_Node" type="Node3D" unique_id=823061864 node_paths=PackedStringArray("test_planet")]
 script = ExtResource("1_00acv")
+test_planet = NodePath("Mercury orbit/PathFollow3D")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=599568856]
 transform = Transform3D(1, 0, 0, 0, 0.48602286, 0.87394613, 0, -0.87394613, 0.48602286, 2.3708496, 105.87341, 8.682129)
