@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://de3onbwfhqkcn"]
+
+[ext_resource type="Script" uid="uid://4eu2aw8kf15l" path="res://Code/venus_path.gd" id="1_esofv"]
+
+[sub_resource type="Curve3D" id="Curve3D_7qbnw"]
+closed = true
+_data = {
+"points": PackedVector3Array(-254.5, 0, 0, 254.5, 0, 0, 0, 0, -221.3, 254.5, 0, 0, -254.5, 0, 0, 0, 0, 221.3),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[node name="Venus" type="Path3D" unique_id=453224264]
+curve = SubResource("Curve3D_7qbnw")
+script = ExtResource("1_esofv")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="." unique_id=1579943110]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -221.3)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="PathFollow3D" unique_id=2070452620]
+remote_path = NodePath("../../CSGSphere3D")
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=677711383]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -221.3)
+radius = 0.012

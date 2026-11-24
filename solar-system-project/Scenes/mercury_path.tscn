@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://1upge37amid7"]
+
+[ext_resource type="Script" uid="uid://bvx7xk1vroign" path="res://Code/mercury_path.gd" id="1_58iba"]
+
+[sub_resource type="Curve3D" id="Curve3D_x5qk4"]
+closed = true
+_data = {
+"points": PackedVector3Array(124.7, 0, 0, -124.7, 0, 0, 0, 0, -118.8, -124.7, 0, 0, 124.7, 0, 0, 0, 0, 118.8),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[node name="Mercury Path" type="Path3D" unique_id=1153692196]
+curve = SubResource("Curve3D_x5qk4")
+script = ExtResource("1_58iba")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="." unique_id=1639455487]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -118.8)
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="PathFollow3D" unique_id=707799140]
+remote_path = NodePath("../../CSGSphere3D")
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=2001946503]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -118.8)
+radius = 0.005
