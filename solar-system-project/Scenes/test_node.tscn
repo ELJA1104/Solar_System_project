@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://du1ck1svscnty" path="res://Scenes/saturn.tscn" id="7_lg4s8"]
 [ext_resource type="PackedScene" uid="uid://chj8tc40afkvo" path="res://Scenes/uranus.tscn" id="8_bcw5j"]
 [ext_resource type="PackedScene" uid="uid://b6ckv5dvgyerh" path="res://Scenes/neptune.tscn" id="9_lkd4k"]
+[ext_resource type="Texture2D" uid="uid://c7p0qdwywfiix" path="res://Solar system with elliptical orbit.jpg" id="10_vbd8y"]
 
 [node name="Test_Node" type="Node3D" unique_id=823061864]
 script = ExtResource("1_00acv")
@@ -36,3 +37,7 @@ radius = 1.43
 [node name="Uranus" parent="." unique_id=2047488907 instance=ExtResource("8_bcw5j")]
 
 [node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1932758506]
+transform = Transform3D(19.59, 0, 0, 0, -8.563061e-07, 19.59, 0, -19.59, -8.563061e-07, 17.135, 0, -16.8)
+texture = ExtResource("10_vbd8y")

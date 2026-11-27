@@ -1,5 +1,3 @@
-
-
 Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also include min and max), avg axis rotation speed, planet tilt angle, duration of  day.
 
 1)Sun: 
