@@ -39,5 +39,5 @@ radius = 1.43
 [node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1932758506]
-transform = Transform3D(19.59, 0, 0, 0, -8.563061e-07, 19.59, 0, -19.59, -8.563061e-07, 17.135, 0, -16.8)
+transform = Transform3D(12.765, 0, 0, 0, -5.579759e-07, 12.765, 0, -12.765, -5.579759e-07, 2.2437801, 0, -2.2307053)
 texture = ExtResource("10_vbd8y")
