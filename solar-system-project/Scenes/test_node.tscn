@@ -9,13 +9,12 @@
 [ext_resource type="PackedScene" uid="uid://du1ck1svscnty" path="res://Scenes/saturn.tscn" id="7_lg4s8"]
 [ext_resource type="PackedScene" uid="uid://chj8tc40afkvo" path="res://Scenes/uranus.tscn" id="8_bcw5j"]
 [ext_resource type="PackedScene" uid="uid://b6ckv5dvgyerh" path="res://Scenes/neptune.tscn" id="9_lkd4k"]
-[ext_resource type="Texture2D" uid="uid://c7p0qdwywfiix" path="res://Solar system with elliptical orbit.jpg" id="10_vbd8y"]
 
 [node name="Test_Node" type="Node3D" unique_id=823061864]
 script = ExtResource("1_00acv")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=599568856]
-transform = Transform3D(1, 0, 0, 0, 0.48602286, 0.87394613, 0, -0.87394613, 0.48602286, 2.3708496, 105.87341, 8.682129)
+transform = Transform3D(1, 0, 0, 0, 0.66889226, 0.74335945, 0, -0.74335945, 0.66889226, 2.3708496, 64.229164, 9.456078)
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
 
@@ -37,7 +36,3 @@ radius = 1.43
 [node name="Uranus" parent="." unique_id=2047488907 instance=ExtResource("8_bcw5j")]
 
 [node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
-
-[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1932758506]
-transform = Transform3D(12.765, 0, 0, 0, -5.579759e-07, 12.765, 0, -12.765, -5.579759e-07, 2.2437801, 0, -2.2307053)
-texture = ExtResource("10_vbd8y")

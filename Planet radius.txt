@@ -11,9 +11,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 2) Mercury
 * Equatorial diameter: 4,880 kilometers
 * Polar diameter:  4,876 kilometers
-* Tilt angle: 2 degrees
+* Axis Tilt angle: Basically none
 * Duration of day: 176 Earth days
-* Avg axis rotation speed: 10.892 kilometers/hour
+* Avg axis rotation speed:  0.256 degrees/hour
 * Direction of axis rotation: Counterclockwise
 * Perihelion: 4.6*10^7 kilometer
 * Aphelion: 6.9*10^7 kilometer
@@ -23,9 +23,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 
 3) Venus
 * Equatorial & Polar parameter: 12,104 kilometers
-* Tilt angle: 3 degrees
+* Axis Tilt angle: 177.3 degrees
 * Duration of day: 243 Earth days
-* Avg axis rotation speed: 6.52 kilometers/hour
+* Avg axis rotation speed: 0.062 degrees/hour
 * Direction of axis rotation: Clockwise
 * Perihelion: 1.07*10^8 kilometer
 * Aphelion: 1.09*10^8 kilometer
@@ -36,9 +36,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 4) Earth
 * Equatorial diameter: 12,756 kilometers
 * Polar diameter: 12,714 kilometers
-* Tilt angle: 23.4 degrees
+* Axis Tilt angle: 23.26 degrees
 * Duration of day: 1 Earth day (23.9 hours)
-* Avg axis rotation speed: 1,674.7 kilometers/hour
+* Avg axis rotation speed: 15 degrees/hour
 * Direction of axis rotation: Counterclockwise
 * Perihelion: 1.47*10^8 kilometer
 * Aphelion: 1.52*10^8 kilometer
@@ -49,9 +49,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 5) Mars
 * Equatorial diameter: 6,780 kilometers
 * Polar diameter: 6,752 kilometers
-* Tilt angle: 23.4 degrees
+* Axis Tilt angle: 25.19 degrees
 * Duration of day: 24.6 hours
-* Avg axis rotation speed: 867.5 kilometers/hour
+* Avg axis rotation speed: 14.62 degrees/hour
 * Direction of axis rotation: Counterclockwise
 * Perihelion: 2.07*10^8 kilometer
 * Aphelion: 2.49*10^8 kilometer
@@ -62,11 +62,11 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 6) Jupiter
 * Equatorial diameter: 142,984 kilometers
 * Polar diameter: 133,708 diameter
-* Tilt angle: 3 degrees
+* Axis Tilt angle: 3.13 degrees
 * Duration of day: 9.9 hours
-* Avg axis rotation speed: 45,583 kilometers/hour
+* Avg axis rotation speed: 36.3 degrees/hour
 * Direction of axis rotation: Counterclockwise
-* Perihelion: 7.410^8 kilometer
+* Perihelion: 7.4*10^8 kilometer
 * Aphelion: 8.16*10^8 kilometer
 * Avg orbital speed: 13.06 kilometer/second
 * Duration for a full orbit around the Sun: 4,333 Earth days
@@ -75,9 +75,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 7) Saturn
 * Equatorial diameter: 120,536 kilometers
 * Polar diameter: 108,728 kilometers
-* Tilt angle: 26.73 degrees
+* Axis Tilt angle: 26.73 degrees
 * Duration of day: 10.7 hours
-* Avg axis rotation speed: 36,840 kilometers/hour
+* Avg axis rotation speed: 33.64 degrees/hour
 * Direction of axis rotation: Counterclockwise
 * Perihelion: 1.36*10^9 kilometer
 * Aphelion: 1.51*10^9 kilometer
@@ -88,9 +88,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 8) Uranus
 * Equatorial diameter: 51,118 kilometers
 * Polar diameter: 49,946
-* Tilt angle: 97.77 degrees
+* Axis Tilt angle: 97.77 degrees
 * Duration of day: 17 hours
-* Avg axis rotation speed: 9,320 kilometers/hour
+* Avg axis rotation speed: 20.9 degrees/hour
 * Direction of axis rotation: Clockwise
 * Perihelion: 2.73*10^9 kilometer
 * Aphelion: 3*10^9 kilometer
@@ -101,9 +101,9 @@ Planet diameter (equatorial), avg distance from Sun, avg orbital speed (also inc
 9) Neptune
 * Equatorial diameter: 49,528 kilometers
 * Polar diameter: 48,682 kilometers
-* Tilt angle: 28 degrees
+* Axis Tilt angle: 28.32 degrees
 * Duration of day: 16 hours
-* Avg axis rotation speed: 9,720 kilometers/hour
+* Avg axis rotation speed: 22.5 degrees/hour
 * Direction of axis rotation: Counterclockwise
 * Perihelion: 4.47*10^9 kilometer
 * Aphelion: 4.56*10^9 kilometer

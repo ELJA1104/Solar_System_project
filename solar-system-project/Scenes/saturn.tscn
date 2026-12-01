@@ -10,17 +10,24 @@ _data = {
 }
 point_count = 2
 
-[node name="Saturn" type="Path3D" unique_id=1346053604]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_twb7m"]
+
+[node name="Saturn" type="Path3D" unique_id=1346053604 node_paths=PackedStringArray("SaturnPath", "Saturn")]
 curve = SubResource("Curve3D_0avek")
 script = ExtResource("1_sycj7")
+SaturnPath = NodePath("SaturnPath")
+Saturn = NodePath("Saturn")
 
-[node name="PathFollow3D" type="PathFollow3D" parent="." unique_id=1176971675]
+[node name="SaturnPath" type="PathFollow3D" parent="." unique_id=1176971675]
 transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 9.536743e-07, 0, -2786.4)
 progress = 18418.797
 
-[node name="RemoteTransform3D" type="RemoteTransform3D" parent="PathFollow3D" unique_id=1498646127]
-remote_path = NodePath("../../CSGSphere3D")
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="SaturnPath" unique_id=1498646127]
+remote_path = NodePath("../../Saturn")
+update_rotation = false
+update_scale = false
 
-[node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=832492976]
-transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 9.536743e-07, 0, -2786.4)
+[node name="Saturn" type="CSGSphere3D" parent="." unique_id=832492976]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.8933714, -0.44931892, 0, 0.449319, 0.8933712, 9.536743e-07, 0, -2786.4)
 radius = 0.123
+material = SubResource("StandardMaterial3D_twb7m")
