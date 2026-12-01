@@ -5,7 +5,7 @@
 [sub_resource type="Curve3D" id="Curve3D_0avek"]
 closed = true
 _data = {
-"points": PackedVector3Array(-4448.5, 0, 0, 4448.5, 0, 0, 0, 0, -2868.3, 4448.5, 0, 0, -4448.5, 0, 0, 0, 0, 2868.3),
+"points": PackedVector3Array(-3823, 0, 0, 3823, 0, 0, 0, 0, -2786.4, 3823, 0, 0, -3823, 0, 0, 0, 0, 3093),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
@@ -15,11 +15,12 @@ curve = SubResource("Curve3D_0avek")
 script = ExtResource("1_sycj7")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="." unique_id=1176971675]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -2868.3)
+transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 9.536743e-07, 0, -2786.4)
+progress = 18418.797
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="PathFollow3D" unique_id=1498646127]
 remote_path = NodePath("../../CSGSphere3D")
 
 [node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=832492976]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -2868.3)
+transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 9.536743e-07, 0, -2786.4)
 radius = 0.123
