@@ -1,6 +1,6 @@
 extends Path3D
 @export var EarthPath : PathFollow3D
-@export var Earth : CSGSphere3D
+@export var Earth : Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

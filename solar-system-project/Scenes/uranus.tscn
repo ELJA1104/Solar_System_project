@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://chj8tc40afkvo"]
 
 [ext_resource type="Script" uid="uid://cp8a48erqevcx" path="res://Code/uranus_path.gd" id="1_p4nnw"]
+[ext_resource type="PackedScene" uid="uid://c3nsgrhvcovog" path="res://Blender_Assets/uranus.blend" id="2_wp3aj"]
 
 [sub_resource type="Curve3D" id="Curve3D_wp3aj"]
 closed = true
@@ -10,24 +11,20 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wp3aj"]
-
 [node name="Uranus" type="Path3D" unique_id=2047488907 node_paths=PackedStringArray("UranusPath", "Uranus")]
 curve = SubResource("Curve3D_wp3aj")
 script = ExtResource("1_p4nnw")
 UranusPath = NodePath("UranusPath")
-Uranus = NodePath("Uranus")
+Uranus = NodePath("uranus")
 
 [node name="UranusPath" type="PathFollow3D" parent="." unique_id=1814044038]
 transform = Transform3D(-4.3711374e-08, 0, -0.99999964, 0, 1, 0, 0.99999964, 0, -4.3711374e-08, 3.8146973e-06, 0, -5593.1987)
 progress = 36877.703
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="UranusPath" unique_id=170807377]
-remote_path = NodePath("../../Uranus")
+remote_path = NodePath("../../uranus")
 update_rotation = false
 update_scale = false
 
-[node name="Uranus" type="CSGSphere3D" parent="." unique_id=476981926]
-transform = Transform3D(0.99999964, 0, 0, 0, -0.13571563, 0.99074745, 0, -0.9907478, -0.13571559, 3.8146973e-06, 0, -5593.1987)
-radius = 0.052
-material = SubResource("StandardMaterial3D_wp3aj")
+[node name="uranus" parent="." unique_id=2127633608 instance=ExtResource("2_wp3aj")]
+transform = Transform3D(1, 0, 0, 0, -0.13571563, 0.9907478, 0, -0.9907478, -0.13571563, 3.8146973e-06, 0, -5593.1987)

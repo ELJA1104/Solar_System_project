@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bi27oe6n40hbn"]
 
 [ext_resource type="Script" uid="uid://c5kuy6mgmt48y" path="res://Code/test_node.gd" id="1_00acv"]
+[ext_resource type="PackedScene" uid="uid://bjhbricvfqotd" path="res://Blender_Assets/sun.blend" id="2_vbd8y"]
 [ext_resource type="PackedScene" uid="uid://1upge37amid7" path="res://Scenes/mercury_path.tscn" id="2_ylgs7"]
 [ext_resource type="PackedScene" uid="uid://de3onbwfhqkcn" path="res://Scenes/venus.tscn" id="3_bnw5s"]
 [ext_resource type="PackedScene" uid="uid://dbbpapap1fhs2" path="res://Scenes/earth.tscn" id="4_vbd8y"]
@@ -10,6 +11,9 @@
 [ext_resource type="PackedScene" uid="uid://chj8tc40afkvo" path="res://Scenes/uranus.tscn" id="8_bcw5j"]
 [ext_resource type="PackedScene" uid="uid://b6ckv5dvgyerh" path="res://Scenes/neptune.tscn" id="9_lkd4k"]
 
+[sub_resource type="Environment" id="Environment_vbd8y"]
+background_mode = 1
+
 [node name="Test_Node" type="Node3D" unique_id=823061864]
 script = ExtResource("1_00acv")
 
@@ -17,9 +21,17 @@ script = ExtResource("1_00acv")
 transform = Transform3D(1, 0, 0, 0, 0.66889226, 0.74335945, 0, -0.74335945, 0.66889226, 2.3708496, 64.229164, 9.456078)
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 
-[node name="Sun" type="CSGSphere3D" parent="Sun (placeholder)" unique_id=1437406635]
-radius = 1.43
+[node name="sun" parent="Sun (placeholder)" unique_id=1927274175 instance=ExtResource("2_vbd8y")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun" unique_id=572180871]
+light_color = Color(0.9953062, 0.8680777, 0.3250078, 1)
+light_energy = 5.0
+light_volumetric_fog_energy = 2.0
+light_size = 1.0
+omni_range = 500.0
+omni_attenuation = 10.0
 
 [node name="Mercury Path" parent="." unique_id=1153692196 instance=ExtResource("2_ylgs7")]
 
@@ -36,3 +48,6 @@ radius = 1.43
 [node name="Uranus" parent="." unique_id=2047488907 instance=ExtResource("8_bcw5j")]
 
 [node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
+environment = SubResource("Environment_vbd8y")

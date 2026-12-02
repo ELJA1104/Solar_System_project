@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dbbpapap1fhs2"]
 
 [ext_resource type="Script" uid="uid://dke7cjvnptf6h" path="res://Code/earth_path.gd" id="1_ngbl3"]
+[ext_resource type="PackedScene" uid="uid://ceigxb0ktvtw7" path="res://Blender_Assets/earth.blend" id="2_8nujt"]
 
 [sub_resource type="Curve3D" id="Curve3D_8nujt"]
 closed = true
@@ -10,25 +11,21 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_esofv"]
-
 [node name="Earth" type="Path3D" unique_id=35049444 node_paths=PackedStringArray("EarthPath", "Earth")]
 curve = SubResource("Curve3D_8nujt")
 script = ExtResource("1_ngbl3")
 EarthPath = NodePath("EarthPath")
-Earth = NodePath("Earth")
+Earth = NodePath("earth")
 
 [node name="EarthPath" type="PathFollow3D" parent="." unique_id=1606843210]
 transform = Transform3D(-4.371136e-08, 0, 0.99999934, 0, 1, 0, -0.99999934, 0, -4.371136e-08, -1.1920929e-07, 0, -301.20007)
 progress = 1925.8984
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="EarthPath" unique_id=861333239]
-transform = Transform3D(0.99999994, 0, -3.5527137e-15, 0, 1, 0, 3.5527137e-15, 0, 0.99999994, -0.008514404, 0.012187036, -3.7198333e-10)
-remote_path = NodePath("../../Earth")
+transform = Transform3D(0.99999994, 0, -3.5527137e-15, 0, 1, 0, 3.5527137e-15, 0, 0.99999994, -0.009, 0, 0)
+remote_path = NodePath("../../earth")
 update_rotation = false
 update_scale = false
 
-[node name="Earth" type="CSGSphere3D" parent="." unique_id=724945231]
-transform = Transform3D(1, 0, 0, 0, 0.91844636, 0.3955455, 0, -0.3955455, 0.91844636, -1.192091e-07, 0.012187036, -301.19156)
-radius = 0.013
-material = SubResource("StandardMaterial3D_esofv")
+[node name="earth" parent="." unique_id=2044820197 instance=ExtResource("2_8nujt")]
+transform = Transform3D(1, 0, 0, 0, 0.91844636, 0.3955455, 0, -0.3955455, 0.91844636, -1.1881589e-07, 0, -301.19107)

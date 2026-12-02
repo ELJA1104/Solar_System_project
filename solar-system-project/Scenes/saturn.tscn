@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://du1ck1svscnty"]
 
 [ext_resource type="Script" uid="uid://bxy6lklqasf82" path="res://Code/saturn_path.gd" id="1_sycj7"]
+[ext_resource type="PackedScene" uid="uid://cg8dcmy055bhi" path="res://Blender_Assets/saturn.blend" id="2_0avek"]
 
 [sub_resource type="Curve3D" id="Curve3D_0avek"]
 closed = true
@@ -10,24 +11,20 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_twb7m"]
-
 [node name="Saturn" type="Path3D" unique_id=1346053604 node_paths=PackedStringArray("SaturnPath", "Saturn")]
 curve = SubResource("Curve3D_0avek")
 script = ExtResource("1_sycj7")
 SaturnPath = NodePath("SaturnPath")
-Saturn = NodePath("Saturn")
+Saturn = NodePath("saturn")
 
 [node name="SaturnPath" type="PathFollow3D" parent="." unique_id=1176971675]
 transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 9.536743e-07, 0, -2786.4)
 progress = 18418.797
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="SaturnPath" unique_id=1498646127]
-remote_path = NodePath("../../Saturn")
+remote_path = NodePath("../../saturn")
 update_rotation = false
 update_scale = false
 
-[node name="Saturn" type="CSGSphere3D" parent="." unique_id=832492976]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.8933714, -0.44931892, 0, 0.449319, 0.8933712, 9.536743e-07, 0, -2786.4)
-radius = 0.123
-material = SubResource("StandardMaterial3D_twb7m")
+[node name="saturn" parent="." unique_id=208797533 instance=ExtResource("2_0avek")]
+transform = Transform3D(1, 0, 0, 0, 0.8933714, 0.449319, 0, -0.449319, 0.8933714, 9.536743e-07, 0, -2786.4)

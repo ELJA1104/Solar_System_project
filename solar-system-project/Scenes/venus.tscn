@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://de3onbwfhqkcn"]
 
 [ext_resource type="Script" uid="uid://4eu2aw8kf15l" path="res://Code/venus_path.gd" id="1_esofv"]
+[ext_resource type="PackedScene" uid="uid://dv588lsvl8rdi" path="res://Blender_Assets/venus.blend" id="2_7qbnw"]
 
 [sub_resource type="Curve3D" id="Curve3D_7qbnw"]
 closed = true
@@ -10,24 +11,21 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_58iba"]
-
 [node name="Venus" type="Path3D" unique_id=453224264 node_paths=PackedStringArray("VenusPath", "Venus")]
 curve = SubResource("Curve3D_7qbnw")
 script = ExtResource("1_esofv")
 VenusPath = NodePath("VenusPath")
-Venus = NodePath("Venus")
+Venus = NodePath("venus")
 
 [node name="VenusPath" type="PathFollow3D" parent="." unique_id=1579943110]
 transform = Transform3D(-4.3711054e-08, 0, -0.9999924, 0, 1, 0, 0.9999924, 0, -4.3711054e-08, 0, 0, -219)
 progress = 1393.1798
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="VenusPath" unique_id=2070452620]
-remote_path = NodePath("../../Venus")
+transform = Transform3D(1, 0, 0, 0, -0.99888986, 0.04710638, 0, -0.04710638, -0.99888986, 0, 0, 0)
+remote_path = NodePath("../../venus")
 update_rotation = false
 update_scale = false
 
-[node name="Venus" type="CSGSphere3D" parent="." unique_id=677711383]
-transform = Transform3D(0.9999922, 0, 0, 0, -0.99888986, 0.04710602, 0, -0.04710638, -0.9988822, 0, 0, -219)
-radius = 0.012
-material = SubResource("StandardMaterial3D_58iba")
+[node name="venus" parent="." unique_id=1086386034 instance=ExtResource("2_7qbnw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -219)

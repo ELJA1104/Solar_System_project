@@ -1,6 +1,6 @@
 extends Path3D
 @export var MarsPath : PathFollow3D
-@export var Mars : CSGSphere3D
+@export var Mars : Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

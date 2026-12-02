@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://did8s3kcnc3ua"]
 
 [ext_resource type="Script" uid="uid://dok16qrvp1oil" path="res://Code/jupiter_path.gd" id="1_llnej"]
+[ext_resource type="PackedScene" uid="uid://l6rnsxl8d57y" path="res://Blender_Assets/jupiter.blend" id="2_ijod8"]
 
 [sub_resource type="Curve3D" id="Curve3D_ijod8"]
 closed = true
@@ -10,24 +11,20 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_460am"]
-
 [node name="Jupiter" type="Path3D" unique_id=1168794944 node_paths=PackedStringArray("JupiterPath", "Jupiter")]
 curve = SubResource("Curve3D_ijod8")
 script = ExtResource("1_llnej")
 JupiterPath = NodePath("JupiterPath")
-Jupiter = NodePath("Jupiter")
+Jupiter = NodePath("jupiter")
 
 [node name="JupiterPath" type="PathFollow3D" parent="." unique_id=1350516004]
 transform = Transform3D(-4.3711363e-08, 0, -0.9999994, 0, 1, 0, 0.9999994, 0, -4.3711363e-08, 0, 0, -1516.1001)
 progress = 10018.369
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="JupiterPath" unique_id=1688612893]
-remote_path = NodePath("../../Jupiter")
+remote_path = NodePath("../../jupiter")
 update_rotation = false
 update_scale = false
 
-[node name="Jupiter" type="CSGSphere3D" parent="." unique_id=152270990]
-transform = Transform3D(0.99999934, 0, 0, 0, 0.9985366, 0.05407878, 0, -0.05407881, 0.99853605, 0, 0, -1516.1001)
-radius = 0.146
-material = SubResource("StandardMaterial3D_460am")
+[node name="jupiter" parent="." unique_id=1971061154 instance=ExtResource("2_ijod8")]
+transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0, -1516.1001)

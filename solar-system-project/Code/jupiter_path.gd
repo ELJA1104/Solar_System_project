@@ -1,6 +1,6 @@
 extends Path3D
 @export var JupiterPath : PathFollow3D
-@export var Jupiter : CSGSphere3D
+@export var Jupiter : Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

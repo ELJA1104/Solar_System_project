@@ -1,6 +1,6 @@
 extends Path3D
 @export var UranusPath : PathFollow3D
-@export var Uranus : CSGSphere3D
+@export var Uranus : Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

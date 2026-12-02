@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://1upge37amid7"]
 
 [ext_resource type="Script" uid="uid://bvx7xk1vroign" path="res://Code/mercury_path.gd" id="1_58iba"]
+[ext_resource type="PackedScene" uid="uid://dempmiw0732hk" path="res://Blender_Assets/mercury.blend" id="2_x5qk4"]
 
 [sub_resource type="Curve3D" id="Curve3D_x5qk4"]
 closed = true
@@ -14,17 +15,16 @@ point_count = 2
 curve = SubResource("Curve3D_x5qk4")
 script = ExtResource("1_58iba")
 MercuryPath = NodePath("MercuryPath")
-Mercury = NodePath("Mercury")
+Mercury = NodePath("mercury")
 
 [node name="MercuryPath" type="PathFollow3D" parent="." unique_id=1639455487]
-transform = Transform3D(-0.033312935, 0, 0.99939305, 0, 1, 0, -0.99939305, 0, -0.033312935, 0, 0, -94.240005)
+transform = Transform3D(-0.03331291, 0, 0.9993922, 0, 1, 0, -0.9993922, 0, -0.03331291, 0, 0, -94.240005)
 progress = 737.5427
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="MercuryPath" unique_id=707799140]
-remote_path = NodePath("../../Mercury")
+remote_path = NodePath("../../mercury")
 update_rotation = false
 update_scale = false
 
-[node name="Mercury" type="CSGSphere3D" parent="." unique_id=2001946503]
-transform = Transform3D(0.9999491, 0, 0, 0, 1, 0, 0, 0, 0.9999491, 0, 0, -94.240005)
-radius = 5.0
+[node name="mercury" parent="." unique_id=1678485768 instance=ExtResource("2_x5qk4")]
+transform = Transform3D(1000, 0, 0, 0, 1000, 0, 0, 0, 1000, 0, 0, -94.240005)
