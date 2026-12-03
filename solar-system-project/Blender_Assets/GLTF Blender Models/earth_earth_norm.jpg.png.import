@@ -2,7 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<< Updated upstream
 uid="uid://dsijy3r6suk3c"
+=======
+uid="uid://di5os85l3uajl"
+>>>>>>> Stashed changes
 path.s3tc="res://.godot/imported/earth_earth_norm.jpg.png-2aa7a620b3b99e9d30e38cb5bb5c9810.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],

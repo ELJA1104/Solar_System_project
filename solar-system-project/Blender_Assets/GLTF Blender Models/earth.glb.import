@@ -3,7 +3,11 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
+<<<<<<< Updated upstream
 uid="uid://cfvxyrvxrk6e0"
+=======
+uid="uid://c36kmqohddje2"
+>>>>>>> Stashed changes
 path="res://.godot/imported/earth.glb-45cfddd6f74fa20b878685290e976fef.scn"
 
 [deps]

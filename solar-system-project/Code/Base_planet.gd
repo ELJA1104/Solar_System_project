@@ -12,3 +12,8 @@ func _process(delta: float) -> void:
 	if follow_path:
 		follow_path.progress_ratio += Godot_orbit_speed * delta #Delta turns 60 frames into 1 second
 		Planet.rotate_object_local(Vector3.UP, deg_to_rad(Rotation_Degree) * delta)
+
+#this is a test
+#noel is a slacker piece of shit
+
+#A6400 + Sigma 18-50mm is kinda tuff

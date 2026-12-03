@@ -2,7 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<< Updated upstream
 uid="uid://dqk0l8lvqonyw"
+=======
+uid="uid://bw0u1o7appccf"
+>>>>>>> Stashed changes
 path.s3tc="res://.godot/imported/earth_earthClouds_diff.jpg.png-1e07b0f0c08b083b47d01165d8447ca0.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
