@@ -10,5 +10,5 @@ roughness = 0.0
 
 [node name="earth" unique_id=2044820197 instance=ExtResource("1_5hhxn")]
 
-[node name="Cube_001" parent="." index="0" unique_id=656821902]
+[node name="Cube_001" parent="." index="0" unique_id=495070603]
 surface_material_override/0 = SubResource("StandardMaterial3D_w108j")

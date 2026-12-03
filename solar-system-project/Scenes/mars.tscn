@@ -1,30 +1,42 @@
 [gd_scene format=3 uid="uid://dkl760r5lp5io"]
 
-[ext_resource type="Script" uid="uid://cg2xgkd4ox2eg" path="res://Code/mars_path.gd" id="1_460am"]
+[ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_y1m5t"]
 [ext_resource type="PackedScene" uid="uid://bwlh0oc7g0thn" path="res://Blender_Assets/mars.blend" id="2_y1m5t"]
 
 [sub_resource type="Curve3D" id="Curve3D_y1m5t"]
 closed = true
 _data = {
-"points": PackedVector3Array(-608.8, 0, 0, 608.8, 0, 0, 0, 0, -424.1, 608.8, 0, 0, -608.8, 0, 0, 0, 0, 510),
+"points": PackedVector3Array(608.8, 0, 0, -608.8, 0, 0, 0, 0, -424.1, -608.8, 0, 0, 608.8, 0, 0, 0, 0, 510),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
 
-[node name="Mars" type="Path3D" unique_id=1076153328 node_paths=PackedStringArray("MarsPath", "Mars")]
+[node name="Mars" type="Path3D" unique_id=1076153328 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_y1m5t")
-script = ExtResource("1_460am")
-MarsPath = NodePath("MarsPath")
-Mars = NodePath("mars")
+script = ExtResource("1_y1m5t")
+Duration_Of_Orbit_in_Hour = 16488.0
+Rotation_Degree = 878.04
+follow_path = NodePath("MarsPath")
+Planet = NodePath("Mars/mars")
 
 [node name="MarsPath" type="PathFollow3D" parent="." unique_id=1862424403]
-transform = Transform3D(-4.371134e-08, 0, -0.99999887, 0, 1, 0, 0.99999887, 0, -4.371134e-08, 1.1920929e-07, 0, -424.10004)
+transform = Transform3D(-4.371134e-08, 0, 0.99999887, 0, 1, 0, -0.99999887, 0, -4.371134e-08, -1.1920929e-07, 0, -424.10004)
 progress = 2929.6543
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="MarsPath" unique_id=1205930772]
-remote_path = NodePath("../../mars")
+remote_path = NodePath("../../Mars")
 update_rotation = false
 update_scale = false
 
-[node name="mars" parent="." unique_id=1603443860 instance=ExtResource("2_y1m5t")]
-transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 1.1920929e-07, 0, -424.10004)
+[node name="Mars" type="Node3D" parent="." unique_id=666956517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1920929e-07, 0, -424.10004)
+
+[node name="Label3D" type="Label3D" parent="Mars" unique_id=2124309974]
+transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 0, 0.02, 0)
+pixel_size = 0.0015
+billboard = 1
+fixed_size = true
+text = "Mars"
+
+[node name="mars" parent="Mars" unique_id=1603443860 instance=ExtResource("2_y1m5t")]
+transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 0, 0, 0)

@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://bi27oe6n40hbn"]
 
-[ext_resource type="Script" uid="uid://c5kuy6mgmt48y" path="res://Code/test_node.gd" id="1_00acv"]
 [ext_resource type="PackedScene" uid="uid://bjhbricvfqotd" path="res://Blender_Assets/sun.blend" id="2_vbd8y"]
 [ext_resource type="PackedScene" uid="uid://1upge37amid7" path="res://Scenes/mercury_path.tscn" id="2_ylgs7"]
 [ext_resource type="PackedScene" uid="uid://de3onbwfhqkcn" path="res://Scenes/venus.tscn" id="3_bnw5s"]
@@ -15,7 +14,6 @@
 background_mode = 1
 
 [node name="Test_Node" type="Node3D" unique_id=823061864]
-script = ExtResource("1_00acv")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=599568856]
 transform = Transform3D(1, 0, 0, 0, 0.66889226, 0.74335945, 0, -0.74335945, 0.66889226, 2.3708496, 64.229164, 9.456078)
@@ -26,10 +24,21 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 [node name="sun" parent="Sun (placeholder)" unique_id=1927274175 instance=ExtResource("2_vbd8y")]
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun" unique_id=572180871]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 light_color = Color(0.9953062, 0.8680777, 0.3250078, 1)
 light_energy = 5.0
 light_size = 1.0
 omni_range = 500.0
+
+[node name="Label3D" type="Label3D" parent="Sun (placeholder)/sun" unique_id=234771401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7285829, 0)
+visible = false
+pixel_size = 0.001
+billboard = 1
+fixed_size = true
+text = "Sun"
+font_size = 22
+outline_size = 8
 
 [node name="Mercury Path" parent="." unique_id=1153692196 instance=ExtResource("2_ylgs7")]
 

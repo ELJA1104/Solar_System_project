@@ -1,30 +1,42 @@
 [gd_scene format=3 uid="uid://did8s3kcnc3ua"]
 
-[ext_resource type="Script" uid="uid://dok16qrvp1oil" path="res://Code/jupiter_path.gd" id="1_llnej"]
+[ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_ijod8"]
 [ext_resource type="PackedScene" uid="uid://l6rnsxl8d57y" path="res://Blender_Assets/jupiter.blend" id="2_ijod8"]
 
 [sub_resource type="Curve3D" id="Curve3D_ijod8"]
 closed = true
 _data = {
-"points": PackedVector3Array(-2086.2, 0, 0, 2086.2, 0, 0, 0, 0, -1516.1, 2086.2, 0, 0, -2086.2, 0, 0, 0, 0, 1671.8),
+"points": PackedVector3Array(2085.2, 0, 0, -2086.2, 0, 0, 0, 0, -1516.1, -2086.2, 0, 0, 2086.2, 0, 0, 0, 0, 1671.8),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
 
-[node name="Jupiter" type="Path3D" unique_id=1168794944 node_paths=PackedStringArray("JupiterPath", "Jupiter")]
+[node name="Jupiter" type="Path3D" unique_id=1168794944 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_ijod8")
-script = ExtResource("1_llnej")
-JupiterPath = NodePath("JupiterPath")
-Jupiter = NodePath("jupiter")
+script = ExtResource("1_ijod8")
+Duration_Of_Orbit_in_Hour = 103992.0
+Rotation_Degree = 2181.8
+follow_path = NodePath("JupiterPath")
+Planet = NodePath("Jupiter/jupiter")
 
 [node name="JupiterPath" type="PathFollow3D" parent="." unique_id=1350516004]
-transform = Transform3D(-4.3711363e-08, 0, -0.9999994, 0, 1, 0, 0.9999994, 0, -4.3711363e-08, 0, 0, -1516.1001)
+transform = Transform3D(-4.3711363e-08, 0, 0.9999994, 0, 1, 0, -0.9999994, 0, -4.3711363e-08, 0, 0, -1516.1001)
 progress = 10018.369
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="JupiterPath" unique_id=1688612893]
-remote_path = NodePath("../../jupiter")
+remote_path = NodePath("../../Jupiter")
 update_rotation = false
 update_scale = false
 
-[node name="jupiter" parent="." unique_id=1971061154 instance=ExtResource("2_ijod8")]
-transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0, -1516.1001)
+[node name="Jupiter" type="Node3D" parent="." unique_id=453117744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1516.1001)
+
+[node name="Label3D" type="Label3D" parent="Jupiter" unique_id=465829516]
+transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0.2, 0)
+pixel_size = 0.0015
+billboard = 1
+fixed_size = true
+text = "Jupiter"
+
+[node name="jupiter" parent="Jupiter" unique_id=1971061154 instance=ExtResource("2_ijod8")]
+transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0, 0)

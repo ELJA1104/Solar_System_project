@@ -1,30 +1,43 @@
 [gd_scene format=3 uid="uid://du1ck1svscnty"]
 
-[ext_resource type="Script" uid="uid://bxy6lklqasf82" path="res://Code/saturn_path.gd" id="1_sycj7"]
+[ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_0avek"]
 [ext_resource type="PackedScene" uid="uid://cg8dcmy055bhi" path="res://Blender_Assets/saturn.blend" id="2_0avek"]
 
 [sub_resource type="Curve3D" id="Curve3D_0avek"]
 closed = true
 _data = {
-"points": PackedVector3Array(-3823, 0, 0, 3823, 0, 0, 0, 0, -2786.4, 3823, 0, 0, -3823, 0, 0, 0, 0, 3093),
+"points": PackedVector3Array(3823, 0, 0, -3823, 0, 0, 0, 0, -2786.4, -3823, 0, 0, 3822, 0, 0, 0, 0, 3093),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
 
-[node name="Saturn" type="Path3D" unique_id=1346053604 node_paths=PackedStringArray("SaturnPath", "Saturn")]
+[node name="Saturn" type="Path3D" unique_id=1346053604 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_0avek")
-script = ExtResource("1_sycj7")
-SaturnPath = NodePath("SaturnPath")
-Saturn = NodePath("saturn")
+script = ExtResource("1_0avek")
+Duration_Of_Orbit_in_Hour = 258144.0
+Rotation_Degree = 2018.6
+follow_path = NodePath("SaturnPath")
+Planet = NodePath("Saturn/saturn")
 
 [node name="SaturnPath" type="PathFollow3D" parent="." unique_id=1176971675]
-transform = Transform3D(-4.371138e-08, 0, -0.9999998, 0, 1, 0, 0.9999998, 0, -4.371138e-08, 9.536743e-07, 0, -2786.4)
+transform = Transform3D(-4.371138e-08, 0, 0.9999998, 0, 1, 0, -0.9999998, 0, -4.371138e-08, 0, 0, -2786.4)
 progress = 18418.797
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="SaturnPath" unique_id=1498646127]
-remote_path = NodePath("../../saturn")
+remote_path = NodePath("../../Saturn")
 update_rotation = false
 update_scale = false
 
-[node name="saturn" parent="." unique_id=208797533 instance=ExtResource("2_0avek")]
-transform = Transform3D(1, 0, 0, 0, 0.8933714, 0.449319, 0, -0.449319, 0.8933714, 9.536743e-07, 0, -2786.4)
+[node name="Saturn" type="Node3D" parent="." unique_id=2013530453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2786.4)
+
+[node name="Label3D" type="Label3D" parent="Saturn" unique_id=1783722724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+pixel_size = 0.0015
+billboard = 1
+fixed_size = true
+text = "Saturn
+"
+
+[node name="saturn" parent="Saturn" unique_id=208797533 instance=ExtResource("2_0avek")]
+transform = Transform3D(1, 0, 0, 0, 0.8933714, 0.449319, 0, -0.449319, 0.8933714, 0, 0, 0)

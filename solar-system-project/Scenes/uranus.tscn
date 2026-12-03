@@ -1,30 +1,42 @@
 [gd_scene format=3 uid="uid://chj8tc40afkvo"]
 
-[ext_resource type="Script" uid="uid://cp8a48erqevcx" path="res://Code/uranus_path.gd" id="1_p4nnw"]
+[ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_wp3aj"]
 [ext_resource type="PackedScene" uid="uid://c3nsgrhvcovog" path="res://Blender_Assets/uranus.blend" id="2_wp3aj"]
 
 [sub_resource type="Curve3D" id="Curve3D_wp3aj"]
 closed = true
 _data = {
-"points": PackedVector3Array(-7676, 0, 0, 7676, 0, 0, 0, 0, -5593.2, 7676, 0, 0, -7676, 0, 0, 0, 0, 6146.4),
+"points": PackedVector3Array(7676, 0, 0, -7676, 0, 0, 0, 0, -5593.2, -7676, 0, 0, 7676, 0, 0, 0, 0, 6146.4),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
 
-[node name="Uranus" type="Path3D" unique_id=2047488907 node_paths=PackedStringArray("UranusPath", "Uranus")]
+[node name="Uranus" type="Path3D" unique_id=2047488907 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_wp3aj")
-script = ExtResource("1_p4nnw")
-UranusPath = NodePath("UranusPath")
-Uranus = NodePath("uranus")
+script = ExtResource("1_wp3aj")
+Duration_Of_Orbit_in_Hour = 736.488
+Rotation_Degree = 1272.08
+follow_path = NodePath("UranusPath")
+Planet = NodePath("Uranus/uranus")
 
 [node name="UranusPath" type="PathFollow3D" parent="." unique_id=1814044038]
-transform = Transform3D(-4.3711374e-08, 0, -0.99999964, 0, 1, 0, 0.99999964, 0, -4.3711374e-08, 3.8146973e-06, 0, -5593.1987)
+transform = Transform3D(-4.3711374e-08, 0, 0.99999964, 0, 1, 0, -0.99999964, 0, -4.3711374e-08, -3.8146973e-06, 0, -5593.1987)
 progress = 36877.703
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="UranusPath" unique_id=170807377]
-remote_path = NodePath("../../uranus")
+remote_path = NodePath("../../Uranus")
 update_rotation = false
 update_scale = false
 
-[node name="uranus" parent="." unique_id=2127633608 instance=ExtResource("2_wp3aj")]
-transform = Transform3D(1, 0, 0, 0, -0.13571563, 0.9907478, 0, -0.9907478, -0.13571563, 3.8146973e-06, 0, -5593.1987)
+[node name="Uranus" type="Node3D" parent="." unique_id=1656219887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8146973e-06, 0, -5593.1987)
+
+[node name="Label3D" type="Label3D" parent="Uranus" unique_id=1967723048]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.1, 0)
+pixel_size = 0.0015
+billboard = 1
+fixed_size = true
+text = "Uranus"
+
+[node name="uranus" parent="Uranus" unique_id=2127633608 instance=ExtResource("2_wp3aj")]
+transform = Transform3D(1, 0, 0, 0, -0.13571563, 0.9907478, 0, -0.9907478, -0.13571563, 0, 0, 0)

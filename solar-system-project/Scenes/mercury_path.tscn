@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://1upge37amid7"]
 
-[ext_resource type="Script" uid="uid://bvx7xk1vroign" path="res://Code/mercury_path.gd" id="1_58iba"]
+[ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_x5qk4"]
 [ext_resource type="PackedScene" uid="uid://dempmiw0732hk" path="res://Blender_Assets/mercury.blend" id="2_x5qk4"]
 
 [sub_resource type="Curve3D" id="Curve3D_x5qk4"]
@@ -11,20 +11,30 @@ _data = {
 }
 point_count = 2
 
-[node name="Mercury" type="Path3D" unique_id=1153692196 node_paths=PackedStringArray("MercuryPath", "Mercury")]
+[node name="Mercury" type="Path3D" unique_id=1153692196 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_x5qk4")
-script = ExtResource("1_58iba")
-MercuryPath = NodePath("MercuryPath")
-Mercury = NodePath("mercury")
+script = ExtResource("1_x5qk4")
+Duration_Of_Orbit_in_Hour = 2112.0
+Rotation_Degree = 15.36
+follow_path = NodePath("MercuryPath")
+Planet = NodePath("Mercury/mercury planet")
 
 [node name="MercuryPath" type="PathFollow3D" parent="." unique_id=1639455487]
-transform = Transform3D(-0.03331291, 0, 0.9993922, 0, 1, 0, -0.9993922, 0, -0.03331291, 0, 0, -94.240005)
-progress = 737.5427
+transform = Transform3D(0.03331299, 0, 0.99939024, 0, 1, 0, -0.99939024, 0, 0.03331299, 0, 0, -94.24)
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="MercuryPath" unique_id=707799140]
-remote_path = NodePath("../../mercury")
+remote_path = NodePath("../../Mercury")
 update_rotation = false
 update_scale = false
 
-[node name="mercury" parent="." unique_id=1678485768 instance=ExtResource("2_x5qk4")]
-transform = Transform3D(1000, 0, 0, 0, 1000, 0, 0, 0, 1000, 0, 0, -94.240005)
+[node name="Mercury" type="Node3D" parent="." unique_id=421973693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -94.24)
+
+[node name="Label3D" type="Label3D" parent="Mercury" unique_id=1107446502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+pixel_size = 0.0015
+billboard = 1
+fixed_size = true
+text = "Mercury"
+
+[node name="mercury planet" parent="Mercury" unique_id=1678485768 instance=ExtResource("2_x5qk4")]
