@@ -12,6 +12,7 @@
 
 [sub_resource type="Environment" id="Environment_vbd8y"]
 background_mode = 1
+background_color = Color(0.32420272, 0.32420275, 0.32420272, 1)
 
 [node name="Test_Node" type="Node3D" unique_id=823061864]
 
