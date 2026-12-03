@@ -3,11 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-<<<<<<< Updated upstream
-uid="uid://cfvxyrvxrk6e0"
-=======
-uid="uid://c36kmqohddje2"
->>>>>>> Stashed changes
+uid="uid://bagp138dr82sr"
 path="res://.godot/imported/earth.glb-45cfddd6f74fa20b878685290e976fef.scn"
 
 [deps]
@@ -46,4 +42,4 @@ materials/extract_path=""
 _subresources={}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
-gltf/texture_map_mode=1
+gltf/texture_map_mode=0
