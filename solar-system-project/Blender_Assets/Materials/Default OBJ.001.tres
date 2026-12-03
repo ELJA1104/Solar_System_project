@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://u3vd0fb7r1m"]
+
+[ext_resource type="Texture2D" uid="uid://n45fl0ngf57f" path="res://Blender_Assets/textures/earthClouds_diff.jpg.001.png" id="1_2g5dx"]
+[ext_resource type="Texture2D" uid="uid://cetmxolwddvwy" path="res://Blender_Assets/textures/earth_norm.jpg.001.png" id="2_eoyff"]
+
+[resource]
+resource_name = "Default OBJ.001"
+albedo_texture = ExtResource("1_2g5dx")
+metallic = 0.25
+roughness = 0.9
+normal_enabled = true
+normal_texture = ExtResource("2_eoyff")
+texture_repeat = false
+metadata/_gltf_primary_texture_coord = 0

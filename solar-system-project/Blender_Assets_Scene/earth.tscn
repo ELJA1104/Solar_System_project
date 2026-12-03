@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cawjicpmjmrr0"]
+
+[ext_resource type="PackedScene" uid="uid://ceigxb0ktvtw7" path="res://Blender_Assets/earth.blend" id="1_5hhxn"]
+[ext_resource type="Texture2D" uid="uid://n45fl0ngf57f" path="res://Blender_Assets/textures/earthClouds_diff.jpg.001.png" id="2_s38qf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w108j"]
+albedo_texture = ExtResource("2_s38qf")
+metallic = 1.0
+roughness = 0.0
+
+[node name="earth" unique_id=2044820197 instance=ExtResource("1_5hhxn")]
+
+[node name="Cube_001" parent="." index="0" unique_id=656821902]
+surface_material_override/0 = SubResource("StandardMaterial3D_w108j")

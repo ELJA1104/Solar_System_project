@@ -28,10 +28,8 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 [node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun" unique_id=572180871]
 light_color = Color(0.9953062, 0.8680777, 0.3250078, 1)
 light_energy = 5.0
-light_volumetric_fog_energy = 2.0
 light_size = 1.0
 omni_range = 500.0
-omni_attenuation = 10.0
 
 [node name="Mercury Path" parent="." unique_id=1153692196 instance=ExtResource("2_ylgs7")]
 
