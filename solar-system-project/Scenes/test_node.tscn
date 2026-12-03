@@ -12,24 +12,31 @@
 
 [sub_resource type="Environment" id="Environment_vbd8y"]
 background_mode = 1
-background_color = Color(0.32420272, 0.32420275, 0.32420272, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 0.0
+glow_enabled = true
+glow_bloom = 0.5
 
 [node name="Test_Node" type="Node3D" unique_id=823061864]
+metadata/_tc_uuid = "6659289497537524446"
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=599568856]
 transform = Transform3D(1, 0, 0, 0, 0.66889226, 0.74335945, 0, -0.74335945, 0.66889226, 2.3708496, 64.229164, 9.456078)
+metadata/_tc_uuid = "5716440677567478356"
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+metadata/_tc_uuid = "347032688575139202"
 
 [node name="sun" parent="Sun (placeholder)" unique_id=1927274175 instance=ExtResource("2_vbd8y")]
+metadata/_tc_uuid = "1808998639947377314"
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun" unique_id=572180871]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
-light_color = Color(0.9953062, 0.8680777, 0.3250078, 1)
-light_energy = 5.0
+light_energy = 200.0
 light_size = 1.0
-omni_range = 500.0
+omni_range = 1621.6563
+metadata/_tc_uuid = "6255037651171320232"
 
 [node name="Label3D" type="Label3D" parent="Sun (placeholder)/sun" unique_id=234771401]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7285829, 0)
@@ -40,22 +47,32 @@ fixed_size = true
 text = "Sun"
 font_size = 22
 outline_size = 8
+metadata/_tc_uuid = "6481568841115309831"
 
 [node name="Mercury Path" parent="." unique_id=1153692196 instance=ExtResource("2_ylgs7")]
+metadata/_tc_uuid = "8250775322819805151"
 
 [node name="Venus" parent="." unique_id=453224264 instance=ExtResource("3_bnw5s")]
+metadata/_tc_uuid = "6241882701824225681"
 
 [node name="Earth" parent="." unique_id=35049444 instance=ExtResource("4_vbd8y")]
+metadata/_tc_uuid = "3652414806004862820"
 
 [node name="Mars" parent="." unique_id=1076153328 instance=ExtResource("5_3yutv")]
+metadata/_tc_uuid = "4636362977946149961"
 
 [node name="Jupiter" parent="." unique_id=1168794944 instance=ExtResource("6_ruiem")]
+metadata/_tc_uuid = "5761637345433809019"
 
 [node name="Saturn" parent="." unique_id=1346053604 instance=ExtResource("7_lg4s8")]
+metadata/_tc_uuid = "128826229749491724"
 
 [node name="Uranus" parent="." unique_id=2047488907 instance=ExtResource("8_bcw5j")]
+metadata/_tc_uuid = "3288434023657713675"
 
 [node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
+metadata/_tc_uuid = "1066783212936809832"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
 environment = SubResource("Environment_vbd8y")
+metadata/_tc_uuid = "7078141944563173273"

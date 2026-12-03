@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://b6ckv5dvgyerh"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_uyuqh"]
-[ext_resource type="PackedScene" uid="uid://cogrsboa7gqkm" path="res://Blender_Assets/neptune.blend" id="2_uyuqh"]
 
 [sub_resource type="Curve3D" id="Curve3D_6vqto"]
 closed = true
@@ -11,28 +10,28 @@ _data = {
 }
 point_count = 2
 
-[node name="Neptune" type="Path3D" unique_id=1466854155 node_paths=PackedStringArray("follow_path", "Planet")]
+[node name="Neptune" type="Path3D" unique_id=1466854155 node_paths=PackedStringArray("follow_path")]
 curve = SubResource("Curve3D_6vqto")
 script = ExtResource("1_uyuqh")
 Duration_Of_Orbit_in_Hour = 1444560.0
 Rotation_Degree = 1350.0
 follow_path = NodePath("NeptunePath")
-Planet = NodePath("Neptune/neptune")
+metadata/_tc_uuid = "6685098653410009062"
 
 [node name="NeptunePath" type="PathFollow3D" parent="." unique_id=296087532]
 transform = Transform3D(-4.371137e-08, 0, 0.9999996, 0, 1, 0, -0.9999996, 0, -4.371137e-08, -3.8146973e-06, 0, -9158.1)
 progress = 58123.887
+metadata/_tc_uuid = "7970336111155382692"
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="NeptunePath" unique_id=2105969558]
 remote_path = NodePath("../../Neptune")
 update_rotation = false
 update_scale = false
+metadata/_tc_uuid = "6312663407417512193"
 
 [node name="Neptune" type="Node3D" parent="." unique_id=967771907]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8146973e-06, 0, -9158.1)
-
-[node name="neptune" parent="Neptune" unique_id=1725557390 instance=ExtResource("2_uyuqh")]
-transform = Transform3D(1, 0, 0, 0, 0.88047737, 0.4740882, 0, -0.4740882, 0.88047737, 0, 0, 0)
+metadata/_tc_uuid = "4857352534493001203"
 
 [node name="Label3D" type="Label3D" parent="Neptune" unique_id=413526622]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
@@ -40,3 +39,4 @@ pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Neptune"
+metadata/_tc_uuid = "5944619850939653080"

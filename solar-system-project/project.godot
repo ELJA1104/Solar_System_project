@@ -25,6 +25,10 @@ window/stretch/aspect="expand"
 
 enabled=PackedStringArray("res://addons/team_create/plugin.cfg")
 
+[filesystem]
+
+import/blender/enabled=false
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

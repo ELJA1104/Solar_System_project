@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://dbbpapap1fhs2"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_8nujt"]
-[ext_resource type="PackedScene" uid="uid://ceigxb0ktvtw7" path="res://Blender_Assets/earth.blend" id="2_8nujt"]
 
 [sub_resource type="Curve3D" id="Curve3D_8nujt"]
 closed = true
@@ -11,26 +10,29 @@ _data = {
 }
 point_count = 2
 
-[node name="Earth" type="Path3D" unique_id=35049444 node_paths=PackedStringArray("follow_path", "Planet")]
+[node name="Earth" type="Path3D" unique_id=35049444 node_paths=PackedStringArray("follow_path")]
 curve = SubResource("Curve3D_8nujt")
 script = ExtResource("1_8nujt")
 Duration_Of_Orbit_in_Hour = 8766.0
 Rotation_Degree = 900.0
 follow_path = NodePath("EarthPath")
-Planet = NodePath("Earth/earth planet")
+metadata/_tc_uuid = "4084653554474425188"
 
 [node name="EarthPath" type="PathFollow3D" parent="." unique_id=1606843210]
 transform = Transform3D(-4.371118e-08, 0, 0.9999952, 0, 1, 0, -0.9999952, 0, -4.371118e-08, -1.1920929e-07, 0, -301.20007)
 progress = 1925.8984
+metadata/_tc_uuid = "4558109675892715241"
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="EarthPath" unique_id=861333239]
 transform = Transform3D(0.99999994, 0, -3.5527137e-15, 0, 1, 0, 3.5527137e-15, 0, 0.99999994, -0.009, 0, 0)
 remote_path = NodePath("../../Earth")
 update_rotation = false
 update_scale = false
+metadata/_tc_uuid = "7979127342811950721"
 
 [node name="Earth" type="Node3D" parent="." unique_id=2017408965]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1881589e-07, 0, -301.19107)
+metadata/_tc_uuid = "695770847545156999"
 
 [node name="Label3D" type="Label3D" parent="Earth" unique_id=1215194659]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.02, 0)
@@ -38,6 +40,4 @@ pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Earth"
-
-[node name="earth planet" parent="Earth" unique_id=2044820197 instance=ExtResource("2_8nujt")]
-transform = Transform3D(1, 0, 0, 0, 0.91844636, 0.3955455, 0, -0.3955455, 0.91844636, 0, 0, 0)
+metadata/_tc_uuid = "7724204438906039197"
