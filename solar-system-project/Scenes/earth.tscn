@@ -39,11 +39,17 @@ metadata/_tc_uuid = "695770847545156999"
 [node name="earth" parent="Earth" unique_id=1352614828 instance=ExtResource("2_8nujt")]
 transform = Transform3D(1, 0, 0, 0, 0.91844636, 0.3955455, 0, -0.3955455, 0.91844636, 0, 0, 0)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "835430504898990654"
 
 [node name="Label3D" type="Label3D" parent="Earth" unique_id=1215194659]
-transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.02, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1881589e-07, 0, -301.19107)
+top_level = true
 pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Earth"
 metadata/_tc_uuid = "7724204438906039197"
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Earth" unique_id=542735089]
+remote_path = NodePath("../Label3D")
+metadata/_tc_offline_added = true

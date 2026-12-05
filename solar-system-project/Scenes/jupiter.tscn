@@ -38,11 +38,17 @@ metadata/_tc_uuid = "6287207585989592780"
 [node name="jupiter" parent="Jupiter" unique_id=1411171824 instance=ExtResource("2_ijod8")]
 transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0, 0)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "8077598429291204568"
 
 [node name="Label3D" type="Label3D" parent="Jupiter" unique_id=465829516]
-transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0.2, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1516.1001)
+top_level = true
 pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Jupiter"
 metadata/_tc_uuid = "2393976359514650153"
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Jupiter" unique_id=571024937]
+remote_path = NodePath("../Label3D")
+metadata/_tc_offline_added = true
