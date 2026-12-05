@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://du1ck1svscnty"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_0avek"]
+[ext_resource type="PackedScene" uid="uid://c5x236qsypltv" path="res://Blender_Assets/GLTF Blender Models/saturn.glb" id="2_0avek"]
 
 [sub_resource type="Curve3D" id="Curve3D_0avek"]
 closed = true
@@ -10,12 +11,13 @@ _data = {
 }
 point_count = 2
 
-[node name="Saturn" type="Path3D" unique_id=1346053604 node_paths=PackedStringArray("follow_path")]
+[node name="Saturn" type="Path3D" unique_id=1346053604 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_0avek")
 script = ExtResource("1_0avek")
 Duration_Of_Orbit_in_Hour = 258144.0
 Rotation_Degree = 2018.6
 follow_path = NodePath("SaturnPath")
+Planet = NodePath("Saturn/saturn")
 metadata/_tc_uuid = "4906554269125321107"
 
 [node name="SaturnPath" type="PathFollow3D" parent="." unique_id=1176971675]
@@ -32,6 +34,10 @@ metadata/_tc_uuid = "4484499889382944264"
 [node name="Saturn" type="Node3D" parent="." unique_id=2013530453]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2786.4)
 metadata/_tc_uuid = "5535737913200690252"
+
+[node name="saturn" parent="Saturn" unique_id=1649326106 instance=ExtResource("2_0avek")]
+transform = Transform3D(1, 0, 0, 0, 0.8933714, 0.449319, 0, -0.449319, 0.8933714, 0, 0, 0)
+metadata/_tc_offline_added = true
 
 [node name="Label3D" type="Label3D" parent="Saturn" unique_id=1783722724]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)

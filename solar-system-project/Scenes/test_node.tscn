@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bi27oe6n40hbn"]
 
-[ext_resource type="PackedScene" uid="uid://bjhbricvfqotd" path="res://Blender_Assets/sun.blend" id="2_vbd8y"]
+[ext_resource type="PackedScene" uid="uid://ecw37q738wqt" path="res://Blender_Assets/GLTF Blender Models/sun.glb" id="1_vbd8y"]
 [ext_resource type="PackedScene" uid="uid://1upge37amid7" path="res://Scenes/mercury_path.tscn" id="2_ylgs7"]
 [ext_resource type="PackedScene" uid="uid://de3onbwfhqkcn" path="res://Scenes/venus.tscn" id="3_bnw5s"]
 [ext_resource type="PackedScene" uid="uid://dbbpapap1fhs2" path="res://Scenes/earth.tscn" id="4_vbd8y"]
@@ -9,9 +9,17 @@
 [ext_resource type="PackedScene" uid="uid://du1ck1svscnty" path="res://Scenes/saturn.tscn" id="7_lg4s8"]
 [ext_resource type="PackedScene" uid="uid://chj8tc40afkvo" path="res://Scenes/uranus.tscn" id="8_bcw5j"]
 [ext_resource type="PackedScene" uid="uid://b6ckv5dvgyerh" path="res://Scenes/neptune.tscn" id="9_lkd4k"]
+[ext_resource type="Texture2D" uid="uid://c3ps3k8wxgsog" path="res://Space_Background.jpg" id="10_3yutv"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_yf5fn"]
+panorama = ExtResource("10_3yutv")
+
+[sub_resource type="Sky" id="Sky_g4v7s"]
+sky_material = SubResource("PanoramaSkyMaterial_yf5fn")
 
 [sub_resource type="Environment" id="Environment_vbd8y"]
-background_mode = 1
+background_mode = 2
+sky = SubResource("Sky_g4v7s")
 ambient_light_source = 2
 ambient_light_color = Color(1, 1, 1, 1)
 ambient_light_energy = 0.0
@@ -29,16 +37,16 @@ metadata/_tc_uuid = "5716440677567478356"
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 metadata/_tc_uuid = "347032688575139202"
 
-[node name="sun" parent="Sun (placeholder)" unique_id=1927274175 instance=ExtResource("2_vbd8y")]
-metadata/_tc_uuid = "1808998639947377314"
+[node name="sun2" parent="Sun (placeholder)" unique_id=1297375698 instance=ExtResource("1_vbd8y")]
+metadata/_tc_offline_added = true
 
-[node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun" unique_id=572180871]
+[node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun2" unique_id=572180871]
 light_energy = 200.0
 light_size = 1.0
 omni_range = 1621.6563
 metadata/_tc_uuid = "6255037651171320232"
 
-[node name="Label3D" type="Label3D" parent="Sun (placeholder)/sun" unique_id=234771401]
+[node name="Label3D" type="Label3D" parent="Sun (placeholder)/sun2" unique_id=234771401]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7285829, 0)
 visible = false
 pixel_size = 0.001

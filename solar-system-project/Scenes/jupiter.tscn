@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://did8s3kcnc3ua"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_ijod8"]
+[ext_resource type="PackedScene" uid="uid://x20j0xlxawm0" path="res://Blender_Assets/GLTF Blender Models/jupiter.glb" id="2_ijod8"]
 
 [sub_resource type="Curve3D" id="Curve3D_ijod8"]
 closed = true
@@ -10,12 +11,13 @@ _data = {
 }
 point_count = 2
 
-[node name="Jupiter" type="Path3D" unique_id=1168794944 node_paths=PackedStringArray("follow_path")]
+[node name="Jupiter" type="Path3D" unique_id=1168794944 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_ijod8")
 script = ExtResource("1_ijod8")
 Duration_Of_Orbit_in_Hour = 103992.0
 Rotation_Degree = 2181.8
 follow_path = NodePath("JupiterPath")
+Planet = NodePath("Jupiter/jupiter")
 metadata/_tc_uuid = "7840626177581477396"
 
 [node name="JupiterPath" type="PathFollow3D" parent="." unique_id=1350516004]
@@ -32,6 +34,10 @@ metadata/_tc_uuid = "3201940353450867875"
 [node name="Jupiter" type="Node3D" parent="." unique_id=453117744]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1516.1001)
 metadata/_tc_uuid = "6287207585989592780"
+
+[node name="jupiter" parent="Jupiter" unique_id=1411171824 instance=ExtResource("2_ijod8")]
+transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0, 0)
+metadata/_tc_offline_added = true
 
 [node name="Label3D" type="Label3D" parent="Jupiter" unique_id=465829516]
 transform = Transform3D(1, 0, 0, 0, 0.99853665, 0.054078814, 0, -0.054078814, 0.99853665, 0, 0.2, 0)

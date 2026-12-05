@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://1upge37amid7"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_x5qk4"]
+[ext_resource type="PackedScene" uid="uid://xmmxvwq7o6xq" path="res://Blender_Assets/GLTF Blender Models/mercury.glb" id="2_x5qk4"]
 
 [sub_resource type="Curve3D" id="Curve3D_x5qk4"]
 closed = true
@@ -10,12 +11,13 @@ _data = {
 }
 point_count = 2
 
-[node name="Mercury" type="Path3D" unique_id=1153692196 node_paths=PackedStringArray("follow_path")]
+[node name="Mercury" type="Path3D" unique_id=1153692196 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_x5qk4")
 script = ExtResource("1_x5qk4")
 Duration_Of_Orbit_in_Hour = 2112.0
 Rotation_Degree = 15.36
 follow_path = NodePath("MercuryPath")
+Planet = NodePath("Mercury/mercury")
 metadata/_tc_uuid = "4966746805859528228"
 
 [node name="MercuryPath" type="PathFollow3D" parent="." unique_id=1639455487]
@@ -31,6 +33,9 @@ metadata/_tc_uuid = "6240273074258709362"
 [node name="Mercury" type="Node3D" parent="." unique_id=421973693]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -94.24)
 metadata/_tc_uuid = "4678862189902849029"
+
+[node name="mercury" parent="Mercury" unique_id=522080923 instance=ExtResource("2_x5qk4")]
+metadata/_tc_offline_added = true
 
 [node name="Label3D" type="Label3D" parent="Mercury" unique_id=1107446502]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)

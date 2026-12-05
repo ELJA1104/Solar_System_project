@@ -7,7 +7,7 @@ extends Node
 var Godot_orbit_speed : float 
 func _ready() -> void:
 	Godot_orbit_speed = 60 / Duration_Of_Orbit_in_Hour #60 because 1 Sec = 60 hour
-
+	follow_path.progress_ratio = randf_range(0, 1)
 func _process(delta: float) -> void:
 	if follow_path:
 		follow_path.progress_ratio += Godot_orbit_speed * delta #Delta turns 60 frames into 1 second

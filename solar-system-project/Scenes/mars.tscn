@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dkl760r5lp5io"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_y1m5t"]
+[ext_resource type="PackedScene" uid="uid://cgh08umiq3pqh" path="res://Blender_Assets/GLTF Blender Models/mars.glb" id="2_y1m5t"]
 
 [sub_resource type="Curve3D" id="Curve3D_y1m5t"]
 closed = true
@@ -10,12 +11,13 @@ _data = {
 }
 point_count = 2
 
-[node name="Mars" type="Path3D" unique_id=1076153328 node_paths=PackedStringArray("follow_path")]
+[node name="Mars" type="Path3D" unique_id=1076153328 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_y1m5t")
 script = ExtResource("1_y1m5t")
 Duration_Of_Orbit_in_Hour = 16488.0
 Rotation_Degree = 878.04
 follow_path = NodePath("MarsPath")
+Planet = NodePath("Mars/mars")
 metadata/_tc_uuid = "3653045439638919545"
 
 [node name="MarsPath" type="PathFollow3D" parent="." unique_id=1862424403]
@@ -32,6 +34,10 @@ metadata/_tc_uuid = "7456103479956025093"
 [node name="Mars" type="Node3D" parent="." unique_id=666956517]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1920929e-07, 0, -424.10004)
 metadata/_tc_uuid = "3699618024317379345"
+
+[node name="mars" parent="Mars" unique_id=1636997966 instance=ExtResource("2_y1m5t")]
+transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 0, 0, 0)
+metadata/_tc_offline_added = true
 
 [node name="Label3D" type="Label3D" parent="Mars" unique_id=2124309974]
 transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 0, 0.02, 0)

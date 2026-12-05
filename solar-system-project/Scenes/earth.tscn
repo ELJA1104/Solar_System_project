@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dbbpapap1fhs2"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_8nujt"]
+[ext_resource type="PackedScene" uid="uid://bagp138dr82sr" path="res://Blender_Assets/GLTF Blender Models/earth.glb" id="2_8nujt"]
 
 [sub_resource type="Curve3D" id="Curve3D_8nujt"]
 closed = true
@@ -10,12 +11,13 @@ _data = {
 }
 point_count = 2
 
-[node name="Earth" type="Path3D" unique_id=35049444 node_paths=PackedStringArray("follow_path")]
+[node name="Earth" type="Path3D" unique_id=35049444 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_8nujt")
 script = ExtResource("1_8nujt")
 Duration_Of_Orbit_in_Hour = 8766.0
 Rotation_Degree = 900.0
 follow_path = NodePath("EarthPath")
+Planet = NodePath("Earth/earth")
 metadata/_tc_uuid = "4084653554474425188"
 
 [node name="EarthPath" type="PathFollow3D" parent="." unique_id=1606843210]
@@ -33,6 +35,10 @@ metadata/_tc_uuid = "7979127342811950721"
 [node name="Earth" type="Node3D" parent="." unique_id=2017408965]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1881589e-07, 0, -301.19107)
 metadata/_tc_uuid = "695770847545156999"
+
+[node name="earth" parent="Earth" unique_id=1352614828 instance=ExtResource("2_8nujt")]
+transform = Transform3D(1, 0, 0, 0, 0.91844636, 0.3955455, 0, -0.3955455, 0.91844636, 0, 0, 0)
+metadata/_tc_offline_added = true
 
 [node name="Label3D" type="Label3D" parent="Earth" unique_id=1215194659]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0.02, 0)

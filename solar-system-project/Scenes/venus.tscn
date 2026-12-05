@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://de3onbwfhqkcn"]
 
 [ext_resource type="Script" uid="uid://cn7tk4dslv76f" path="res://Code/Base_planet.gd" id="1_7qbnw"]
+[ext_resource type="PackedScene" uid="uid://bu6v4kvd7aqdp" path="res://Blender_Assets/GLTF Blender Models/venus.glb" id="2_7qbnw"]
 
 [sub_resource type="Curve3D" id="Curve3D_7qbnw"]
 closed = true
@@ -10,12 +11,13 @@ _data = {
 }
 point_count = 2
 
-[node name="Venus" type="Path3D" unique_id=453224264 node_paths=PackedStringArray("follow_path")]
+[node name="Venus" type="Path3D" unique_id=453224264 node_paths=PackedStringArray("follow_path", "Planet")]
 curve = SubResource("Curve3D_7qbnw")
 script = ExtResource("1_7qbnw")
 Duration_Of_Orbit_in_Hour = 5400.0
 Rotation_Degree = 3.7
 follow_path = NodePath("VenusPath")
+Planet = NodePath("Venus/venus")
 metadata/_tc_uuid = "3901187203641069920"
 
 [node name="VenusPath" type="PathFollow3D" parent="." unique_id=1579943110]
@@ -32,6 +34,10 @@ metadata/_tc_uuid = "7710647219087771483"
 [node name="Venus" type="Node3D" parent="." unique_id=986774359]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -219)
 metadata/_tc_uuid = "5533296413462170547"
+
+[node name="venus" parent="Venus" unique_id=1314810020 instance=ExtResource("2_7qbnw")]
+transform = Transform3D(1, 0, 0, 0, -0.99888986, 0.04710638, 0, -0.04710638, -0.99888986, 0, 0, 0)
+metadata/_tc_offline_added = true
 
 [node name="Label3D" type="Label3D" parent="Venus" unique_id=210684071]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
