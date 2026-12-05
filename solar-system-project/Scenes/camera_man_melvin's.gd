@@ -14,4 +14,5 @@ func _physics_process(_delta: float) -> void:
 	if camera_point == 8:
 		camera_point = 0
 
-	global_position = roote.get_planet_cord(camera_point)
+	roote.planet_reparent(camera_point ,self)
+	position = Vector3.ZERO

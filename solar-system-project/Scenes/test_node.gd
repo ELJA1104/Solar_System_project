@@ -9,6 +9,6 @@ func _ready() -> void:
 		var planet = orbit.get_child(1)
 		planet_list.push_front(planet)
 		
-func get_planet_cord(idx : int):
-	var cord : Vector3 = planet_list[idx].global_position
-	return cord
+func planet_reparent(idx : int, child : Node3D):
+	var planet = planet_list[idx]
+	child.reparent(planet)
