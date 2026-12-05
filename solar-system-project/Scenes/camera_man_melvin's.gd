@@ -1,7 +1,6 @@
 extends Node3D
 var camera_point = 0
 @export var roote : root
-@onready var point1 = $"../point1"
 func _ready() -> void:
 	camera_point = 0
 func _physics_process(_delta: float) -> void:

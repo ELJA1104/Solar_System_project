@@ -8,14 +8,17 @@ var speed_multiplier: float
 
 func _ready() -> void:
 	for orbit in orbit_list.get_children():
-		var planet = orbit.get_child(1)
-		planet_list.push_front(planet)
+		if orbit is Path3D:
+			var planet = orbit.get_child(1)
+			planet_list.push_front(planet)
+		else:
+			planet_list.push_front(orbit)
 		
 func planet_reparent(idx : int, child : Node3D):
 	var planet = planet_list[idx]
 	child.reparent(planet)
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	speed_multiplier = GUI.slider.value
 	for orbit in orbit_list.get_children():
 		orbit.planet_speed_multiplier = speed_multiplier

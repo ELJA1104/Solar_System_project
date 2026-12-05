@@ -91,14 +91,18 @@ metadata/_tc_uuid = "3288434023657713675"
 [node name="Neptune" parent="Node3D2" unique_id=1466854155 instance=ExtResource("9_lkd4k")]
 metadata/_tc_uuid = "1066783212936809832"
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
-environment = SubResource("Environment_vbd8y")
-metadata/_tc_uuid = "7078141944563173273"
-
-[node name="point1" type="Node3D" parent="." unique_id=327957516]
+[node name="point1" type="Node3D" parent="Node3D2" unique_id=327957516]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 128.89813, 0)
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "6348533500855089121"
+
+[node name="point2" type="Node3D" parent="Node3D2" unique_id=102825352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2868.6577)
+metadata/_tc_offline_added = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
+environment = SubResource("Environment_vbd8y")
+metadata/_tc_uuid = "7078141944563173273"
 
 [node name="Node3D" type="Node3D" parent="." unique_id=177295178 node_paths=PackedStringArray("roote")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0007447973, -94.2385)
@@ -107,13 +111,12 @@ roote = NodePath("..")
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "3897985160743993481"
 
-[node name="camera" type="Camera3D" parent="Node3D" unique_id=1719262015 node_paths=PackedStringArray("_camera", "_camera_pivot")]
+[node name="camera" type="Camera3D" parent="Node3D" unique_id=1719262015 node_paths=PackedStringArray("_camera_pivot")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0.2)
 fov = 90.0
 near = 0.001
 far = 10000.0
 script = ExtResource("11_3yutv")
-_camera = NodePath(".")
 _camera_pivot = NodePath("..")
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "5307942161144062754"
