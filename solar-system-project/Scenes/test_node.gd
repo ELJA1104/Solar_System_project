@@ -18,7 +18,7 @@ func planet_reparent(idx : int, child : Node3D):
 	var planet = planet_list[idx]
 	child.reparent(planet)
 
-func _physics_process(_delta: float) -> void:
-	speed_multiplier = GUI.slider.value
-	for orbit in orbit_list.get_children():
-		orbit.planet_speed_multiplier = speed_multiplier
+#func _physics_process(_delta: float) -> void:
+	#speed_multiplier = GUI.slider.value
+	#for orbit in orbit_list.get_children():
+		#orbit.planet_speed_multiplier = speed_multiplier

@@ -96,10 +96,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 128.89813, 0)
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "6348533500855089121"
 
-[node name="point2" type="Node3D" parent="Node3D2" unique_id=102825352]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2868.6577)
-metadata/_tc_offline_added = true
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
 environment = SubResource("Environment_vbd8y")
 metadata/_tc_uuid = "7078141944563173273"

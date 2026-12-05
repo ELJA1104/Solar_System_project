@@ -10,7 +10,7 @@ func _physics_process(_delta: float) -> void:
 		camera_point += 1
 	if camera_point == -1:
 		camera_point = 7
-	if camera_point == 8:
+	if camera_point == 9:
 		camera_point = 0
 
 	roote.planet_reparent(camera_point ,self)
