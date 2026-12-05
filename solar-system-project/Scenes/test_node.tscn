@@ -29,15 +29,20 @@ glow_bloom = 0.5
 [node name="Test_Node" type="Node3D" unique_id=823061864]
 metadata/_tc_uuid = "6659289497537524446"
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=599568856]
-transform = Transform3D(1, 0, 0, 0, 0.66889226, 0.74335945, 0, -0.74335945, 0.66889226, 2.3708496, 64.229164, 9.456078)
-metadata/_tc_uuid = "5716440677567478356"
+[node name="all1" type="Camera3D" parent="." unique_id=1719262015]
+transform = Transform3D(1, 0, 0, 0, 0.7549009, 0.6558389, 0, -0.6558389, 0.7549009, 0, 30.912754, 1.5756633)
+metadata/_tc_offline_added = true
+
+[node name="all2" type="Camera3D" parent="." unique_id=423332625]
+transform = Transform3D(-0.795849, 0.2653436, -0.54425836, -0.11289844, 0.818073, 0.56392425, 0.59487677, 0.5102445, -0.6211057, -786.0274, 449.21652, -622.97766)
+metadata/_tc_offline_added = true
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 metadata/_tc_uuid = "347032688575139202"
 
 [node name="sun2" parent="Sun (placeholder)" unique_id=1297375698 instance=ExtResource("1_vbd8y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008273316, 0.04896164, 0.077321626)
 metadata/_tc_offline_added = true
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun2" unique_id=572180871]
@@ -60,26 +65,58 @@ metadata/_tc_uuid = "6481568841115309831"
 [node name="Mercury Path" parent="." unique_id=1153692196 instance=ExtResource("2_ylgs7")]
 metadata/_tc_uuid = "8250775322819805151"
 
+[node name="mercury" type="Camera3D" parent="Mercury Path" unique_id=1652037286]
+transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.034562528, -94.28957)
+metadata/_tc_offline_added = true
+
 [node name="Venus" parent="." unique_id=453224264 instance=ExtResource("3_bnw5s")]
 metadata/_tc_uuid = "6241882701824225681"
+
+[node name="venus" type="Camera3D" parent="Venus" unique_id=416644095]
+transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.028069697, -219.05614)
+metadata/_tc_offline_added = true
 
 [node name="Earth" parent="." unique_id=35049444 instance=ExtResource("4_vbd8y")]
 metadata/_tc_uuid = "3652414806004862820"
 
+[node name="earth" type="Camera3D" parent="Earth" unique_id=114352712]
+transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.06093946, -301.31363)
+metadata/_tc_offline_added = true
+
 [node name="Mars" parent="." unique_id=1076153328 instance=ExtResource("5_3yutv")]
 metadata/_tc_uuid = "4636362977946149961"
+
+[node name="mars" type="Camera3D" parent="Mars" unique_id=1758241687]
+transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.035059065, -424.14877)
+metadata/_tc_offline_added = true
 
 [node name="Jupiter" parent="." unique_id=1168794944 instance=ExtResource("6_ruiem")]
 metadata/_tc_uuid = "5761637345433809019"
 
+[node name="jupiter" type="Camera3D" parent="Jupiter" unique_id=390454363]
+transform = Transform3D(-0.99741405, 0.035585746, -0.062440462, -0.0071863164, 0.81507206, 0.5793148, 0.07150884, 0.5782655, -0.8127087, -7.1525574e-07, 0.7969837, -1516.8347)
+metadata/_tc_offline_added = true
+
 [node name="Saturn" parent="." unique_id=1346053604 instance=ExtResource("7_lg4s8")]
 metadata/_tc_uuid = "128826229749491724"
+
+[node name="saturn" type="Camera3D" parent="Saturn" unique_id=510519340]
+transform = Transform3D(-0.99741405, 0.03558575, -0.06244047, 0.018101715, 0.96519005, 0.26092228, 0.06955204, 0.25911725, -0.96333826, -7.1525574e-07, 0.31499082, -2787.393)
+metadata/_tc_offline_added = true
 
 [node name="Uranus" parent="." unique_id=2047488907 instance=ExtResource("8_bcw5j")]
 metadata/_tc_uuid = "3288434023657713675"
 
+[node name="uranus" type="Camera3D" parent="Uranus" unique_id=1372125122]
+transform = Transform3D(-0.9974141, 0.035585757, -0.06244047, -0.007186317, 0.8150722, 0.5793149, 0.07150885, 0.57826555, -0.81270874, 0.047984123, 0.15063354, -5593.3706)
+metadata/_tc_offline_added = true
+
 [node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
 metadata/_tc_uuid = "1066783212936809832"
+
+[node name="neptune" type="Camera3D" parent="Neptune" unique_id=710356246]
+transform = Transform3D(-0.9974141, 0.035585757, -0.06244047, -0.007186317, 0.8150722, 0.5793149, 0.07150885, 0.57826555, -0.81270874, 0.047984123, 0.15063354, -9158.317)
+metadata/_tc_offline_added = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
 environment = SubResource("Environment_vbd8y")
