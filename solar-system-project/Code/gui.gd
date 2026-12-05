@@ -4,8 +4,18 @@ extends Node2D
 @export var Hour_Label : Label
 @export var Day_Label : Label
 @export var Year_Label : Label
-@export var hours : float
-@export var days : float
-@export var years : float
+@export var hours : int = 0
+@export var days : int = 0
+@export var years : int = 0.
 func _physics_process(delta: float) -> void:
 	label.text = "Multiplier value: " + str(slider.value)
+	Hour_Label.text = "Hours: " + str(hours)
+	Day_Label.text = "Days: " + str(days)
+	Year_Label.text = "Years: " +str(years)
+	
+	if hours == 24:
+		hours = 0
+		days += 1
+	if days == 365:
+		days == 0
+		years += 1
