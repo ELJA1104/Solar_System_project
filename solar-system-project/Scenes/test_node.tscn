@@ -96,7 +96,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 128.89813, 0)
 metadata/_tc_offline_added = true
 
 [node name="Node3D" type="Node3D" parent="." unique_id=177295178 node_paths=PackedStringArray("roote")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0007447973, -94.238495)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0007447973, -94.2385)
 script = ExtResource("11_ruiem")
 roote = NodePath("..")
 metadata/_tc_offline_added = true

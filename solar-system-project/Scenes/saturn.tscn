@@ -41,7 +41,7 @@ metadata/_tc_offline_added = true
 metadata/_tc_uuid = "3286465495418350010"
 
 [node name="Label3D" type="Label3D" parent="Saturn" unique_id=1783722724]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2786.4)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19001278, -2786.4)
 top_level = true
 pixel_size = 0.0015
 billboard = 1
@@ -51,5 +51,7 @@ text = "Saturn
 metadata/_tc_uuid = "4703716755648978693"
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="Saturn" unique_id=1310742006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19001278, 0)
 remote_path = NodePath("../Label3D")
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "3476841143972626289"

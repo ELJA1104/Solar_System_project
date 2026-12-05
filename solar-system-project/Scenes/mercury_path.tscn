@@ -39,7 +39,7 @@ metadata/_tc_offline_added = true
 metadata/_tc_uuid = "1066925684721517250"
 
 [node name="Label3D" type="Label3D" parent="Mercury" unique_id=1107446502]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -94.24)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.010929864, -94.24)
 top_level = true
 pixel_size = 0.0015
 billboard = 1
@@ -48,6 +48,8 @@ text = "Mercury"
 metadata/_tc_uuid = "1549353149288533492"
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="Mercury" unique_id=428617628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.010929864, 0)
 remote_path = NodePath("../Label3D")
 update_scale = false
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "6032786806211049085"
