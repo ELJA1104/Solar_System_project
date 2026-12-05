@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://baoanyi52i62q"]
+
+[ext_resource type="Script" uid="uid://boi834nlgirsd" path="res://Code/gui.gd" id="1_qyd3e"]
+
+[node name="GUI" type="Node2D" unique_id=1990215860 node_paths=PackedStringArray("label", "slider")]
+script = ExtResource("1_qyd3e")
+label = NodePath("Label")
+slider = NodePath("HSlider")
+metadata/_tc_uuid = "3898814692327570463"
+
+[node name="Label" type="Label" parent="." unique_id=798816185]
+offset_top = 96.0
+offset_right = 80.0
+offset_bottom = 128.0
+text = "Hours"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_tc_offline_added = true
+metadata/_tc_uuid = "1375858088329366134"
+
+[node name="HSlider" type="HSlider" parent="." unique_id=58396604]
+offset_top = 616.0
+offset_right = 152.0
+offset_bottom = 656.0
+max_value = 5.0
+metadata/_tc_offline_added = true
+metadata/_tc_uuid = "4660573497018627908"
