@@ -30,10 +30,11 @@ ambient_light_energy = 0.0
 glow_enabled = true
 glow_bloom = 0.5
 
-[node name="Test_Node" type="Node3D" unique_id=823061864 node_paths=PackedStringArray("orbit_list")]
+[node name="Test_Node" type="Node3D" unique_id=823061864 node_paths=PackedStringArray("orbit_list", "GUI")]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 script = ExtResource("1_lg4s8")
 orbit_list = NodePath("Node3D2")
+GUI = NodePath("GUI")
 metadata/_tc_uuid = "6659289497537524446"
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]

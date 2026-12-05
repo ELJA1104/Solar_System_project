@@ -3,4 +3,4 @@ extends Node2D
 @export var slider : Slider
 
 func _physics_process(delta: float) -> void:
-	print(slider.value)
+	label.text = "Multiplier value: " + str(slider.value)

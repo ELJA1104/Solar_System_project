@@ -9,9 +9,9 @@ slider = NodePath("HSlider")
 metadata/_tc_uuid = "3898814692327570463"
 
 [node name="Label" type="Label" parent="." unique_id=798816185]
-offset_top = 96.0
-offset_right = 80.0
-offset_bottom = 128.0
+offset_top = 544.0
+offset_right = 128.0
+offset_bottom = 576.0
 text = "Hours"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -19,11 +19,11 @@ metadata/_tc_offline_added = true
 metadata/_tc_uuid = "1375858088329366134"
 
 [node name="HSlider" type="HSlider" parent="." unique_id=58396604]
-offset_top = 616.0
-offset_right = 152.0
-offset_bottom = 656.0
-min_value = 1.0
+offset_top = 576.0
+offset_right = 320.0
+offset_bottom = 648.0
+min_value = 0.1
 max_value = 50.0
-value = 1.0
+value = 1.1
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "4660573497018627908"
