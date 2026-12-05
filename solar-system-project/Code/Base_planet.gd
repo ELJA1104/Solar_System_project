@@ -11,7 +11,7 @@ func _ready() -> void:
 	follow_path.progress_ratio = randf_range(0, 1)
 func _process(delta: float) -> void:
 	if follow_path:
-		follow_path.progress_ratio += Godot_orbit_speed * delta  #Delta turns 60 frames into 1 second
+		follow_path.progress_ratio += Godot_orbit_speed * delta * planet_speed_multiplier #Delta turns 60 frames into 1 second
 		Planet.rotate_object_local(Vector3.UP, deg_to_rad(Rotation_Degree) * delta * planet_speed_multiplier)
 
 #this is a test

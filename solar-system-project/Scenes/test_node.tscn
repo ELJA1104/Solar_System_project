@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://c3ps3k8wxgsog" path="res://Space_Background.jpg" id="10_3yutv"]
 [ext_resource type="Script" uid="uid://cxtyum651f10l" path="res://Scenes/camera.gd" id="11_3yutv"]
 [ext_resource type="Script" uid="uid://c8btu5w1yugkm" path="res://Scenes/camera_man_melvin's.gd" id="11_ruiem"]
+[ext_resource type="PackedScene" uid="uid://baoanyi52i62q" path="res://Scenes/gui.tscn" id="14_bcw5j"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_yf5fn"]
 panorama = ExtResource("10_3yutv")
@@ -29,10 +30,11 @@ ambient_light_energy = 0.0
 glow_enabled = true
 glow_bloom = 0.5
 
-[node name="Test_Node" type="Node3D" unique_id=823061864 node_paths=PackedStringArray("orbit_list")]
+[node name="Test_Node" type="Node3D" unique_id=823061864 node_paths=PackedStringArray("orbit_list", "GUI")]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 script = ExtResource("1_lg4s8")
 orbit_list = NodePath("Node3D2")
+GUI = NodePath("GUI")
 metadata/_tc_uuid = "6659289497537524446"
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
@@ -119,3 +121,6 @@ metadata/_tc_uuid = "5307942161144062754"
 [node name="Label3D" type="Label3D" parent="Node3D" unique_id=1104379234]
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "6191755589597336323"
+
+[node name="GUI" parent="." unique_id=1990215860 instance=ExtResource("14_bcw5j")]
+metadata/_tc_offline_added = true
