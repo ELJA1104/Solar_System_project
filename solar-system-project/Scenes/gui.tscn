@@ -2,17 +2,21 @@
 
 [ext_resource type="Script" uid="uid://boi834nlgirsd" path="res://Code/gui.gd" id="1_qyd3e"]
 
-[node name="GUI" type="Node2D" unique_id=1990215860 node_paths=PackedStringArray("label", "slider")]
+[node name="GUI" type="Node2D" unique_id=1990215860 node_paths=PackedStringArray("label", "slider", "Hour_Label", "Day_Label", "Year_Label")]
 script = ExtResource("1_qyd3e")
-label = NodePath("Label")
+label = NodePath("Multiplier value label")
 slider = NodePath("HSlider")
+Hour_Label = NodePath("Hour")
+Day_Label = NodePath("Day")
+Year_Label = NodePath("Year")
 metadata/_tc_uuid = "3898814692327570463"
 
-[node name="Label" type="Label" parent="." unique_id=798816185]
-offset_top = 544.0
-offset_right = 128.0
+[node name="Multiplier value label" type="Label" parent="." unique_id=798816185]
+offset_top = 528.0
+offset_right = 328.0
 offset_bottom = 576.0
-text = "Hours"
+theme_override_font_sizes/font_size = 20
+text = "Multiplier value: "
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_tc_offline_added = true
@@ -24,6 +28,37 @@ offset_right = 320.0
 offset_bottom = 648.0
 min_value = 0.1
 max_value = 50.0
-value = 1.1
+step = 0.1
+value = 0.1
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "4660573497018627908"
+
+[node name="Hour" type="Label" parent="." unique_id=1960199941]
+offset_top = 376.0
+offset_right = 128.0
+offset_bottom = 415.0
+theme_override_font_sizes/font_size = 20
+text = "Hour"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_tc_offline_added = true
+
+[node name="Day" type="Label" parent="." unique_id=1588531302]
+offset_top = 424.0
+offset_right = 128.0
+offset_bottom = 464.0
+theme_override_font_sizes/font_size = 20
+text = "Day"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_tc_offline_added = true
+
+[node name="Year" type="Label" parent="." unique_id=470239333]
+offset_top = 472.0
+offset_right = 128.0
+offset_bottom = 512.0
+theme_override_font_sizes/font_size = 20
+text = "Year"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_tc_offline_added = true
