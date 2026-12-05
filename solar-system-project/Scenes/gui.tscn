@@ -29,39 +29,39 @@ offset_bottom = 648.0
 min_value = 0.1
 max_value = 50.0
 step = 0.1
-value = 0.1
+value = 1.0
 metadata/_tc_offline_added = true
 metadata/_tc_uuid = "4660573497018627908"
 
 [node name="Hour" type="Label" parent="." unique_id=1960199941]
-visible = false
 offset_top = 376.0
-offset_right = 128.0
+offset_right = 320.0
 offset_bottom = 415.0
 theme_override_font_sizes/font_size = 20
 text = "Hour"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "6242063805048832253"
 
 [node name="Day" type="Label" parent="." unique_id=1588531302]
-visible = false
 offset_top = 424.0
-offset_right = 128.0
+offset_right = 320.0
 offset_bottom = 464.0
 theme_override_font_sizes/font_size = 20
 text = "Day"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "5968425847542332130"
 
 [node name="Year" type="Label" parent="." unique_id=470239333]
-visible = false
 offset_top = 472.0
-offset_right = 128.0
+offset_right = 320.0
 offset_bottom = 512.0
 theme_override_font_sizes/font_size = 20
 text = "Year"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "6730284626855804547"

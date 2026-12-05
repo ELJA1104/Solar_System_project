@@ -23,4 +23,4 @@ func _physics_process(_delta: float) -> void:
 	speed_multiplier = GUI.slider.value
 	for orbit in orbit_list.get_children():
 		orbit.planet_speed_multiplier = speed_multiplier
-		orbit.Hours = GUI.hours
+	GUI.hours += 1 * speed_multiplier
