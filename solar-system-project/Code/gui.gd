@@ -13,9 +13,9 @@ func _physics_process(delta: float) -> void:
 	Day_Label.text = "Days: " + str(days)
 	Year_Label.text = "Years: " +str(years)
 	
-	if hours == 24:
-		hours = 0
+	if hours > 24:
+		hours -= 24
 		days += 1
-	if days == 365:
-		days == 0
+	if days > 365:
+		days -= 365
 		years += 1

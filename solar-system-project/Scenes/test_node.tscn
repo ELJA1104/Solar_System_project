@@ -91,11 +91,6 @@ metadata/_tc_uuid = "3288434023657713675"
 [node name="Neptune" parent="Node3D2" unique_id=1466854155 instance=ExtResource("9_lkd4k")]
 metadata/_tc_uuid = "1066783212936809832"
 
-[node name="point1" type="Node3D" parent="Node3D2" unique_id=327957516]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 128.89813, 0)
-metadata/_tc_offline_added = true
-metadata/_tc_uuid = "6348533500855089121"
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=655115182]
 environment = SubResource("Environment_vbd8y")
 metadata/_tc_uuid = "7078141944563173273"

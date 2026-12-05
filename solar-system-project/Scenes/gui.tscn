@@ -34,6 +34,7 @@ metadata/_tc_offline_added = true
 metadata/_tc_uuid = "4660573497018627908"
 
 [node name="Hour" type="Label" parent="." unique_id=1960199941]
+visible = false
 offset_top = 376.0
 offset_right = 128.0
 offset_bottom = 415.0
@@ -44,6 +45,7 @@ vertical_alignment = 1
 metadata/_tc_offline_added = true
 
 [node name="Day" type="Label" parent="." unique_id=1588531302]
+visible = false
 offset_top = 424.0
 offset_right = 128.0
 offset_bottom = 464.0
@@ -54,6 +56,7 @@ vertical_alignment = 1
 metadata/_tc_offline_added = true
 
 [node name="Year" type="Label" parent="." unique_id=470239333]
+visible = false
 offset_top = 472.0
 offset_right = 128.0
 offset_bottom = 512.0
