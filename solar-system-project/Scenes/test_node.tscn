@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bi27oe6n40hbn"]
 
+[ext_resource type="Script" uid="uid://cd670p3o7fx7n" path="res://Scenes/test_node.gd" id="1_lg4s8"]
 [ext_resource type="PackedScene" uid="uid://ecw37q738wqt" path="res://Blender_Assets/GLTF Blender Models/sun.glb" id="1_vbd8y"]
 [ext_resource type="PackedScene" uid="uid://1upge37amid7" path="res://Scenes/mercury_path.tscn" id="2_ylgs7"]
 [ext_resource type="PackedScene" uid="uid://de3onbwfhqkcn" path="res://Scenes/venus.tscn" id="3_bnw5s"]
@@ -28,7 +29,9 @@ ambient_light_energy = 0.0
 glow_enabled = true
 glow_bloom = 0.5
 
-[node name="Test_Node" type="Node3D" unique_id=823061864]
+[node name="Test_Node" type="Node3D" unique_id=823061864 node_paths=PackedStringArray("orbit_list")]
+script = ExtResource("1_lg4s8")
+orbit_list = NodePath("Node3D2")
 metadata/_tc_uuid = "6659289497537524446"
 
 [node name="Sun (placeholder)" type="Node3D" parent="." unique_id=589810185]
@@ -56,59 +59,62 @@ font_size = 22
 outline_size = 8
 metadata/_tc_uuid = "6481568841115309831"
 
-[node name="Mercury Path" parent="." unique_id=1153692196 instance=ExtResource("2_ylgs7")]
+[node name="Node3D2" type="Node3D" parent="." unique_id=1807008838]
+metadata/_tc_offline_added = true
+
+[node name="Mercury Path" parent="Node3D2" unique_id=1153692196 instance=ExtResource("2_ylgs7")]
 metadata/_tc_uuid = "8250775322819805151"
 
-[node name="mercury" type="Node3D" parent="Mercury Path" unique_id=1600032778]
+[node name="mercury" type="Node3D" parent="Node3D2/Mercury Path" unique_id=1600032778]
 transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.04280404, -94.26792)
 metadata/_tc_offline_added = true
 
-[node name="Venus" parent="." unique_id=453224264 instance=ExtResource("3_bnw5s")]
+[node name="Venus" parent="Node3D2" unique_id=453224264 instance=ExtResource("3_bnw5s")]
 metadata/_tc_uuid = "6241882701824225681"
 
-[node name="venus" type="Node3D" parent="Venus" unique_id=135672568]
+[node name="venus" type="Node3D" parent="Node3D2/Venus" unique_id=135672568]
 transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.023256041, -219.03105)
 metadata/_tc_offline_added = true
 
-[node name="Earth" parent="." unique_id=35049444 instance=ExtResource("4_vbd8y")]
+[node name="Earth" parent="Node3D2" unique_id=35049444 instance=ExtResource("4_vbd8y")]
 metadata/_tc_uuid = "3652414806004862820"
 
-[node name="earth" type="Node3D" parent="Earth" unique_id=692146647]
+[node name="earth" type="Node3D" parent="Node3D2/Earth" unique_id=692146647]
 transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.036182187, -301.21786)
 metadata/_tc_offline_added = true
 
-[node name="Mars" parent="." unique_id=1076153328 instance=ExtResource("5_3yutv")]
+[node name="Mars" parent="Node3D2" unique_id=1076153328 instance=ExtResource("5_3yutv")]
 metadata/_tc_uuid = "4636362977946149961"
 
-[node name="mars" type="Node3D" parent="Mars" unique_id=1559499720]
+[node name="mars" type="Node3D" parent="Node3D2/Mars" unique_id=1559499720]
 transform = Transform3D(-0.9980487, -3.7180212e-09, -0.062440373, -0.030977627, 0.8682566, 0.49514726, 0.054214265, 0.49611533, -0.8665624, 0, 0.036029622, -424.12103)
 metadata/_tc_offline_added = true
 
-[node name="Jupiter" parent="." unique_id=1168794944 instance=ExtResource("6_ruiem")]
+[node name="Jupiter" parent="Node3D2" unique_id=1168794944 instance=ExtResource("6_ruiem")]
 metadata/_tc_uuid = "5761637345433809019"
 
-[node name="jupiter" type="Node3D" parent="Jupiter" unique_id=31736559]
+[node name="jupiter" type="Node3D" parent="Node3D2/Jupiter" unique_id=31736559]
 transform = Transform3D(-0.9974141, 0.035585757, -0.06244047, -0.007186317, 0.8150722, 0.5793149, 0.07150885, 0.57826555, -0.81270874, -7.1525574e-07, 0.27593094, -1516.3359)
 metadata/_tc_offline_added = true
 
-[node name="Saturn" parent="." unique_id=1346053604 instance=ExtResource("7_lg4s8")]
+[node name="Saturn" parent="Node3D2" unique_id=1346053604 instance=ExtResource("7_lg4s8")]
 metadata/_tc_uuid = "128826229749491724"
 
-[node name="saturn" type="Node3D" parent="Saturn" unique_id=809379964]
+[node name="saturn" type="Node3D" parent="Node3D2/Saturn" unique_id=809379964]
 transform = Transform3D(-0.9974141, 0.035585757, -0.062440477, 0.018101716, 0.9651901, 0.26092228, 0.06955205, 0.25911728, -0.9633384, -7.1525574e-07, 0.22538859, -2786.7373)
 metadata/_tc_offline_added = true
 
-[node name="Uranus" parent="." unique_id=2047488907 instance=ExtResource("8_bcw5j")]
+[node name="Uranus" parent="Node3D2" unique_id=2047488907 instance=ExtResource("8_bcw5j")]
 metadata/_tc_uuid = "3288434023657713675"
 
-[node name="uranus" type="Node3D" parent="Uranus" unique_id=1034750600]
+[node name="uranus" type="Node3D" parent="Node3D2/Uranus" unique_id=1034750600]
 transform = Transform3D(-0.9974141, 0.035585757, -0.062440474, -0.007186317, 0.8150722, 0.5793149, 0.07150885, 0.57826555, -0.81270874, -0.004682988, 0.25529608, -5593.3545)
 metadata/_tc_offline_added = true
 
-[node name="Neptune" parent="." unique_id=1466854155 instance=ExtResource("9_lkd4k")]
+[node name="Neptune" parent="Node3D2" unique_id=1466854155 instance=ExtResource("9_lkd4k")]
 metadata/_tc_uuid = "1066783212936809832"
 
-[node name="neptune" type="Node3D" parent="Neptune" unique_id=1714252835]
+[node name="neptune" type="Node3D" parent="Node3D2/Neptune" unique_id=1714252835]
 transform = Transform3D(-0.9974141, 0.035585757, -0.062440474, -0.007186317, 0.8150722, 0.5793149, 0.07150885, 0.57826555, -0.81270874, 0.0024355054, 0.259863, -9158.275)
 metadata/_tc_offline_added = true
 
@@ -120,13 +126,17 @@ metadata/_tc_uuid = "7078141944563173273"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 128.89813, 0)
 metadata/_tc_offline_added = true
 
-[node name="Node3D" type="Node3D" parent="." unique_id=177295178]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 63.705357, 0)
+[node name="Node3D" type="Node3D" parent="." unique_id=177295178 node_paths=PackedStringArray("roote")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0007447973, -94.238495)
 script = ExtResource("11_ruiem")
+roote = NodePath("..")
 metadata/_tc_offline_added = true
 
 [node name="camera" type="Camera3D" parent="Node3D" unique_id=1719262015 node_paths=PackedStringArray("_camera", "_camera_pivot")]
-transform = Transform3D(1, 6.292494e-09, -4.402855e-09, -4.3960355e-09, 0.93908745, 0.34367827, 6.297258e-09, -0.34367827, 0.93908745, 0, 30.91276, 1.5756683)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.03692627)
+fov = 90.0
+near = 0.001
+far = 1455.77
 script = ExtResource("11_3yutv")
 _camera = NodePath(".")
 _camera_pivot = NodePath("..")
