@@ -42,6 +42,7 @@ metadata/_tc_uuid = "347032688575139202"
 [node name="sun2" parent="Sun (placeholder)" unique_id=1297375698 instance=ExtResource("1_vbd8y")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008273316, 0.04896164, 0.077321626)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "3599793602370070132"
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Sun (placeholder)/sun2" unique_id=572180871]
 light_energy = 150.0
@@ -62,6 +63,7 @@ metadata/_tc_uuid = "6481568841115309831"
 
 [node name="Node3D2" type="Node3D" parent="." unique_id=1807008838]
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "5326399074627936632"
 
 [node name="Mercury Path" parent="Node3D2" unique_id=1153692196 instance=ExtResource("2_ylgs7")]
 metadata/_tc_uuid = "8250775322819805151"
@@ -94,12 +96,14 @@ metadata/_tc_uuid = "7078141944563173273"
 [node name="point1" type="Node3D" parent="." unique_id=327957516]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 128.89813, 0)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "6348533500855089121"
 
 [node name="Node3D" type="Node3D" parent="." unique_id=177295178 node_paths=PackedStringArray("roote")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0007447973, -94.238495)
 script = ExtResource("11_ruiem")
 roote = NodePath("..")
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "3897985160743993481"
 
 [node name="camera" type="Camera3D" parent="Node3D" unique_id=1719262015 node_paths=PackedStringArray("_camera", "_camera_pivot")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0.2)
@@ -110,6 +114,8 @@ script = ExtResource("11_3yutv")
 _camera = NodePath(".")
 _camera_pivot = NodePath("..")
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "5307942161144062754"
 
 [node name="Label3D" type="Label3D" parent="Node3D" unique_id=1104379234]
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "6191755589597336323"
