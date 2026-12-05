@@ -38,11 +38,17 @@ metadata/_tc_uuid = "4857352534493001203"
 [node name="neptune" parent="Neptune" unique_id=54019421 instance=ExtResource("2_uyuqh")]
 transform = Transform3D(1, 0, 0, 0, 0.88047737, 0.4740882, 0, -0.4740882, 0.88047737, 0, 0, 0)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "1513619053994940424"
 
 [node name="Label3D" type="Label3D" parent="Neptune" unique_id=413526622]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8146973e-06, 0, -9158.1)
+top_level = true
 pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Neptune"
 metadata/_tc_uuid = "5944619850939653080"
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Neptune" unique_id=1146066897]
+remote_path = NodePath("../Label3D")
+metadata/_tc_offline_added = true

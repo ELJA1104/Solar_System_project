@@ -38,11 +38,17 @@ metadata/_tc_uuid = "3699618024317379345"
 [node name="mars" parent="Mars" unique_id=1636997966 instance=ExtResource("2_y1m5t")]
 transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 0, 0, 0)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "5083162545296718494"
 
 [node name="Label3D" type="Label3D" parent="Mars" unique_id=2124309974]
-transform = Transform3D(1, 0, 0, 0, 0.90482706, 0.42577928, 0, -0.42577928, 0.90482706, 0, 0.02, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1920929e-07, 0, -424.10004)
+top_level = true
 pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Mars"
 metadata/_tc_uuid = "2435108758846420341"
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Mars" unique_id=1472909182]
+remote_path = NodePath("../Label3D")
+metadata/_tc_offline_added = true

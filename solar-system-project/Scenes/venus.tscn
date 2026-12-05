@@ -38,11 +38,17 @@ metadata/_tc_uuid = "5533296413462170547"
 [node name="venus" parent="Venus" unique_id=1314810020 instance=ExtResource("2_7qbnw")]
 transform = Transform3D(1, 0, 0, 0, -0.99888986, 0.04710638, 0, -0.04710638, -0.99888986, 0, 0, 0)
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "8007867113724431973"
 
 [node name="Label3D" type="Label3D" parent="Venus" unique_id=210684071]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -219)
+top_level = true
 pixel_size = 0.0015
 billboard = 1
 fixed_size = true
 text = "Venus"
 metadata/_tc_uuid = "4149771353734028773"
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Venus" unique_id=903914625]
+remote_path = NodePath("../Label3D")
+metadata/_tc_offline_added = true
